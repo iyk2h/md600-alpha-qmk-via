@@ -35,13 +35,13 @@ VIA configuration requires USB. The saved keymap also applies to Bluetooth input
 
 ## Install on macOS
 
-Use the installation ZIP from [Releases](https://github.com/yangbooom/md600-alpha-qmk-via/releases). For a source checkout, use `macos/Launch.command`. The `.app` is generated with `python3 macos/build_app.py` and included in the installation ZIP.
+Use the installation ZIP from [Releases](https://github.com/yangbooom/md600-alpha-qmk-via/releases). For a source checkout, run `bash macos/Launch.command` from the repository root. To generate the `.app` instead, run `python3 macos/build_app.py` from the same directory. This also sets the launcher permissions. The installation ZIP already includes the `.app`.
 
 Use ordinary CPython 3.9–3.14. The minimum macOS version is 10.15 on Intel or 11 on Apple Silicon. The recommended interpreter is ordinary [Python 3.14 universal2](https://www.python.org/downloads/macos/). Bundled HID libraries do not support Python 3.15 or free-threaded Python.
 
 The app opens a Korean Terminal menu. Keep another keyboard available, close VIA, and connect only one half directly to the Mac. Disconnect the cable between halves during installation.
 
-1. Open `macos/MD600_Alpha_Installer.app` from the installation ZIP, or open `macos/Launch.command`.
+1. From the installation ZIP, open `macos/MD600_Alpha_Installer.app` or `macos/Launch.command`. From source, run `bash macos/Launch.command` in the repository root.
 2. Select `1` to list devices, then `2` for device information. Enter `R` or `L` for the connected half.
 3. Select `3` to download and prepare the official stock recovery files.
 4. Select `4` to save the available backup information. A stock backup is not a complete firmware dump.

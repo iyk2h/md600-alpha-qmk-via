@@ -16,7 +16,7 @@
 |---|---|
 | `START_HERE.html` | 브라우저에서 읽는 한국어 시작 가이드 |
 | `macos/MD600_Alpha_Installer.app` | 배포 ZIP에 포함되는 Terminal 메뉴 실행 앱. 소스에서는 `python3 macos/build_app.py`로 생성하며 Python이 필요합니다. |
-| `macos/Launch.command` | 앱과 같은 메뉴를 여는 대체 실행기 |
+| `macos/Launch.command` | 앱과 같은 메뉴를 여는 실행기. 소스에서는 저장소 최상위에서 `bash macos/Launch.command`로 실행합니다. |
 | `macos/docs/MACOS_GUIDE_KO.md` | 설치, 백업, 순정 복구, 오류별 조치 |
 | `firmware/via/md600_alpha_rgb_v3.json` | VIA Design에서 가져올 V3 정의 |
 | `firmware/via/README_KO.md` | VIA 연결·레이어·저장 확인 |
@@ -28,9 +28,9 @@
 
 ## Mac에서 시작
 
-1. [Releases](https://github.com/yangbooom/md600-alpha-qmk-via/releases)의 설치 ZIP 전체를 압축 해제하십시오. 소스만 받은 경우 `macos/Launch.command`를 사용하십시오. `.app`만 Applications로 복사해도 앱 내부의 펌웨어·의존성은 함께 이동합니다. 외부 가이드는 원래 폴더에 남아 있습니다.
+1. [Releases](https://github.com/yangbooom/md600-alpha-qmk-via/releases)의 설치 ZIP 전체를 압축 해제하십시오. 소스만 받은 경우 저장소 최상위 폴더에서 `bash macos/Launch.command`를 실행하십시오. 같은 위치에서 `python3 macos/build_app.py`로 앱을 생성할 수도 있으며, 이 명령은 실행 권한도 설정합니다. `.app`만 Applications로 복사해도 앱 내부의 펌웨어·의존성은 함께 이동합니다. 외부 가이드는 원래 폴더에 남아 있습니다.
 2. **일반 CPython 3.9~3.14**가 필요합니다. 없으면 [Python 공식 Mac 다운로드](https://www.python.org/downloads/macos/)에서 **일반 CPython 3.14 universal2**를 설치하십시오. 3.15와 free-threaded 빌드는 동봉한 의존성 대상이 아닙니다. Python 본체는 ZIP에 들어 있지 않습니다.
-3. `macos/MD600_Alpha_Installer.app` 또는 `macos/Launch.command`를 여십시오. 처음에는 동봉한 Intel/Apple Silicon용 HID 라이브러리로 사용자 전용 실행 환경을 준비합니다. Homebrew·커널 드라이버·관리자 권한을 요구하지 않습니다.
+3. 배포 ZIP에서는 `macos/MD600_Alpha_Installer.app` 또는 `macos/Launch.command`를 여십시오. 소스에서는 저장소 최상위 폴더에서 `bash macos/Launch.command`를 실행하십시오. 처음에는 동봉한 Intel/Apple Silicon용 HID 라이브러리로 사용자 전용 실행 환경을 준비합니다. Homebrew·커널 드라이버·관리자 권한을 요구하지 않습니다.
 4. 다른 입력용 키보드를 준비하고 VIA를 닫으십시오. 업데이트할 **한쪽만 PC용 USB 포트로 Mac에 연결**합니다. 오른쪽을 먼저 설치한 뒤 왼쪽을 설치하는 순서로 진행하십시오. 좌우 연결 포트와 PC 포트를 혼동하지 마십시오.
 5. 메뉴 **1 장치 목록**, **2 정보/상태**, **3 공식 복구 파일 준비**, **4 백업**을 순서대로 확인하십시오. 복구 파일은 처음에 인터넷으로 공식 ZIP을 받아 해시를 검사합니다.
 6. 메뉴 **5 QMK/VIA 설치**에서 R 또는 L을 선택합니다. 도구가 표시하는 대상·파일 해시를 확인하고 화면의 확인 문구를 입력하면 기록을 시작합니다. 이 확인은 실제 키보드 펌웨어를 바꾸는 마지막 단계입니다.
