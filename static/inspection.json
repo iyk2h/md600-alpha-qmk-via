@@ -1,0 +1,394 @@
+[
+  {
+    "exe": "official/unpacked/MD600 Alpha RGB BT FW  (20240126)/BT Module (L)/513_BT_v2.02_20231226.exe",
+    "exe_sha256": "743c9779b2334fe23001bc07b3943e7a22b48889054b2de60f76e42c29560505",
+    "container": "maaV106",
+    "metadata_size": 11416,
+    "payload_start": "0x1f3200",
+    "device_fields": [
+      "0x0",
+      "0x4d9",
+      "0x1513",
+      "0x211c3000",
+      "0xffffffff",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x200",
+      "0x4d9",
+      "0x1511",
+      "0x4d9",
+      "0x511",
+      "0x34"
+    ],
+    "layouts": [
+      {
+        "section": 0,
+        "layout": 0,
+        "description": "513",
+        "version": "V1.02.02",
+        "firmware_size": 132888,
+        "version_size": 180,
+        "layout_name": "US Layout",
+        "decoded_sha256": "966c6573c0d3af4a3f117288f829c5b340f1d8f840869744e078057762a11202",
+        "payload_file": "alpha_513_V1.02.02.payload.dat",
+        "first_16_words": [
+          "0x20000fb8",
+          "0x1aded",
+          "0xb08d",
+          "0x1ad53",
+          "0xb08d",
+          "0xb08d",
+          "0xb08d",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x1ae79",
+          "0xb08d",
+          "0x0",
+          "0xb08d",
+          "0xb08d"
+        ],
+        "roundtrip_xor_verified": true,
+        "strings_ascii": [
+          {
+            "offset": "0x6b4f",
+            "value": " nRF5x"
+          },
+          {
+            "offset": "0x20514",
+            "value": "MISTEL"
+          }
+        ],
+        "strings_utf16": [
+          {
+            "offset": "0x181",
+            "value": "#$%"
+          },
+          {
+            "offset": "0xcb9",
+            "value": "Fx'"
+          },
+          {
+            "offset": "0x9c11",
+            "value": "Hz("
+          },
+          {
+            "offset": "0x12c07",
+            "value": "Hx("
+          },
+          {
+            "offset": "0x1495f",
+            "value": "H&x"
+          },
+          {
+            "offset": "0x15599",
+            "value": "Hx("
+          },
+          {
+            "offset": "0x17861",
+            "value": "Hx("
+          },
+          {
+            "offset": "0x1a1e0",
+            "value": "@8\\$"
+          },
+          {
+            "offset": "0x1a26e",
+            "value": "dK2"
+          },
+          {
+            "offset": "0x1c04d",
+            "value": "3 P"
+          },
+          {
+            "offset": "0x1c129",
+            "value": "0 0"
+          },
+          {
+            "offset": "0x1e2e7",
+            "value": "G%@ @"
+          },
+          {
+            "offset": "0x1e31d",
+            "value": "%@ "
+          },
+          {
+            "offset": "0x1e4c7",
+            "value": "@`@"
+          },
+          {
+            "offset": "0x1f56f",
+            "value": "@5 "
+          },
+          {
+            "offset": "0x1f9f9",
+            "value": "2  "
+          },
+          {
+            "offset": "0x1fbc5",
+            "value": "%@ "
+          },
+          {
+            "offset": "0x20242",
+            "value": "opru"
+          }
+        ],
+        "candidate_usb_device_descriptors": []
+      }
+    ]
+  },
+  {
+    "exe": "official/unpacked/MD600 Alpha RGB BT FW  (20240126)/Master (L)/upg_MD600_ALPHA_511_2.06_2020111.exe",
+    "exe_sha256": "a58881ab76892b1e9371a6db5b5dc9577257459f21c2b9f67aa08200c3452a11",
+    "container": "maaV106",
+    "metadata_size": 11416,
+    "payload_start": "0x1f3200",
+    "device_fields": [
+      "0x0",
+      "0x4d9",
+      "0x1511",
+      "0x4045200",
+      "0xffffffff",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x4d9",
+      "0x1511",
+      "0x4d9",
+      "0x511",
+      "0x34"
+    ],
+    "layouts": [
+      {
+        "section": 0,
+        "layout": 0,
+        "description": "MD600 Alpha L",
+        "version": "V1.02.06",
+        "firmware_size": 48712,
+        "version_size": 180,
+        "layout_name": "US Layout",
+        "decoded_sha256": "8bd1b6693ac239c824c81d1be314bbf94c954ed71cba6800a5066f0091521213",
+        "payload_file": "alpha_MD600_Alpha_L_V1.02.06.payload.dat",
+        "first_16_words": [
+          "0x20003fe0",
+          "0x32c1",
+          "0x32c5",
+          "0x32c7",
+          "0xffffffff",
+          "0xffffffff",
+          "0xffffffff",
+          "0xffffffff",
+          "0xffffffff",
+          "0xffffffff",
+          "0xffffffff",
+          "0x32c9",
+          "0xffffffff",
+          "0xffffffff",
+          "0x32cb",
+          "0x846d"
+        ],
+        "roundtrip_xor_verified": true,
+        "strings_ascii": [
+          {
+            "offset": "0xac9c",
+            "value": "MISTEL"
+          }
+        ],
+        "strings_utf16": [
+          {
+            "offset": "0x78d",
+            "value": "Hx("
+          },
+          {
+            "offset": "0x7b2b",
+            "value": "`x\""
+          },
+          {
+            "offset": "0xa714",
+            "value": "]Ts"
+          },
+          {
+            "offset": "0xa7b4",
+            "value": "(2=HS^ju"
+          },
+          {
+            "offset": "0xab0a",
+            "value": "?!@ A)B(C1D0E"
+          },
+          {
+            "offset": "0xab40",
+            "value": "3LIF@GXJJMPKHNKeAH*IQR#P\"Q+O"
+          },
+          {
+            "offset": "0xaef8",
+            "value": "(2=HS^ju"
+          },
+          {
+            "offset": "0xb2da",
+            "value": "MD600 Alpha"
+          },
+          {
+            "offset": "0xb2f2",
+            "value": "CY04051101AA0206"
+          },
+          {
+            "offset": "0xb316",
+            "value": "Mistel Co.,Ltd."
+          },
+          {
+            "offset": "0xb3ee",
+            "value": "opru"
+          }
+        ],
+        "candidate_usb_device_descriptors": [
+          {
+            "offset": "0xb294",
+            "raw": "1201000200000040d9041105100203010001",
+            "vid": "0x4d9",
+            "pid": "0x511"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "exe": "official/unpacked/MD600 Alpha RGB BT FW  (20240126)/Slave (R)/upg_MD600_ALPHA_512_v1.2.00_20230627.exe",
+    "exe_sha256": "4ba757a67041b8b83df9b2b60b6a6fd4d2bd6348a846113d16eb459e8aece316",
+    "container": "maaV106",
+    "metadata_size": 11416,
+    "payload_start": "0x1f3200",
+    "device_fields": [
+      "0x0",
+      "0x4d9",
+      "0x1512",
+      "0x4046080",
+      "0xffffffff",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x4d9",
+      "0x1512",
+      "0x4d9",
+      "0x512",
+      "0x34"
+    ],
+    "layouts": [
+      {
+        "section": 0,
+        "layout": 0,
+        "description": "MD600 Alpha R",
+        "version": "V1.02.00",
+        "firmware_size": 35980,
+        "version_size": 180,
+        "layout_name": "US Layout",
+        "decoded_sha256": "949fb3f3a9d17555eb7ea22c81dbc438b196df77b6753dd090a15209d10e3717",
+        "payload_file": "alpha_MD600_Alpha_R_V1.02.00.payload.dat",
+        "first_16_words": [
+          "0x20003fe0",
+          "0x32c1",
+          "0x32c5",
+          "0x32c7",
+          "0xffffffff",
+          "0xffffffff",
+          "0xffffffff",
+          "0xffffffff",
+          "0xffffffff",
+          "0xffffffff",
+          "0xffffffff",
+          "0x32c9",
+          "0xffffffff",
+          "0xffffffff",
+          "0x32cb",
+          "0x6949"
+        ],
+        "roundtrip_xor_verified": true,
+        "strings_ascii": [],
+        "strings_utf16": [
+          {
+            "offset": "0x6ab",
+            "value": "Hx("
+          },
+          {
+            "offset": "0x57cb",
+            "value": "`x\""
+          },
+          {
+            "offset": "0x78d0",
+            "value": "(2=HS^ju"
+          },
+          {
+            "offset": "0x7c5e",
+            "value": "MD600 ALPHA-S"
+          },
+          {
+            "offset": "0x7c7a",
+            "value": "CY04051201A60200"
+          },
+          {
+            "offset": "0x7c9e",
+            "value": "Mistel Co.,Ltd."
+          },
+          {
+            "offset": "0x7da6",
+            "value": "opru"
+          },
+          {
+            "offset": "0x8594",
+            "value": ",,#"
+          }
+        ],
+        "candidate_usb_device_descriptors": [
+          {
+            "offset": "0x7c18",
+            "raw": "1201000200000040d9041205100203010001",
+            "vid": "0x4d9",
+            "pid": "0x512"
+          }
+        ]
+      }
+    ]
+  }
+]
