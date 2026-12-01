@@ -46,6 +46,10 @@ class InstallerError(RuntimeError):
     pass
 
 
+class HIDWriteError(InstallerError):
+    """The output report did not reach the device completely."""
+
+
 def sha256(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -154,7 +158,17 @@ class IAP:
         return b"".join(self.request(0x12, 0x20 + n) for n in range(8))
 
     def reset(self, bootloader):
-        self.send(0x11, 0 if bootloader else 1)
+        """Send a reset. Return False when the half dropped USB first.
+
+        The half can reboot before macOS completes the output report. Then
+        hidapi reports a short write. The caller must confirm the new mode by
+        USB enumeration and must not assume that the reset occurred.
+        """
+        try:
+            self.send(0x11, 0 if bootloader else 1)
+        except HIDWriteError:
+            return False
+        return True
 
     def erase(self, offset, size):
         # Offsets are relative to 0x3000. This client never addresses IAP code.
@@ -323,7 +337,7 @@ class HIDTransport:
     def write(self, packet):
         written = self.device.write(b"\0" + packet)
         if written not in (len(packet), len(packet) + 1):
-            raise InstallerError("Short HID write; update stopped.")
+            raise HIDWriteError("Short HID write; update stopped.")
 
     def read(self, length, timeout_ms):
         return bytes(self.device.read(length, timeout_ms))
@@ -481,7 +495,8 @@ def enter_iap(info):
         else:
             iap = IAP(transport)
             iap.info(side)
-            iap.reset(True)
+            if not iap.reset(True):
+                print("The reset reply did not complete. Waiting for IAP mode.", flush=True)
     finally:
         transport.close()
     # Bounded reconnect wait; no erase/write is attempted if enumeration fails.
@@ -543,8 +558,8 @@ def install(args):
         log["serial_compared"] = check_serial_if_available(record["device"], boot)
         log["verification"] = program_application(iap, args.side, image, version, progress)
         if args.reboot:
-            iap.reset(False)
             log["application_start_requested"] = True
+            log["application_start_write_complete"] = iap.reset(False)
             if args.purpose == "qmk":
                 transport.close()
                 transport = None
@@ -568,6 +583,18 @@ def install(args):
     finally:
         if transport is not None:
             transport.close()
+
+
+def wait_started_application(side):
+    """Wait until the half leaves IAP and shows a stock or QMK application."""
+    for _ in range(40):
+        time.sleep(0.25)
+        candidates = [x for x in devices() if x["side"] == side and x["kind"] in ("stock", "qmk")]
+        if len(candidates) == 1:
+            return candidates[0]
+        if len(candidates) > 1:
+            break
+    raise InstallerError("The application did not appear after the start request. The half can still be in IAP mode.")
 
 
 def wait_application(side, kind, previous=None):
@@ -659,6 +686,8 @@ def main(argv=None):
                 try:
                     iap = IAP(t); iap.info(args.side); iap.reset(False)
                 finally: t.close()
+                started = wait_started_application(args.side)
+                print(json.dumps(serializable_device(started), indent=2, ensure_ascii=False))
         elif args.command == "info":
             info = select_device(args.side); t = HIDTransport(info)
             try:

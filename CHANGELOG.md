@@ -2,6 +2,14 @@
 
 Installer/package versions and firmware versions are listed separately.
 
+## Unreleased
+
+- Treat a short HID write on a reset request as a lost reply, not as a failure. The half can reboot before macOS completes the report.
+- Confirm each reset by USB enumeration. Bootloader entry waits for IAP mode. Application start waits for the stock or QMK application.
+- Make menu `8` wait for the application and show the device that appears.
+- Keep the immediate stop for a short write on all other commands.
+- Add five regression tests for these paths.
+
 ## 0.2.1 · 2026-12-01
 
 Installer 0.2.1 includes QMK firmware 0.2.0.

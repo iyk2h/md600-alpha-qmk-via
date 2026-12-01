@@ -96,6 +96,8 @@ class SimulatedIAP:
         elif command == 0x1F:
             assert 0 < sub <= 52 and sub % 4 == 0
             self.write_packets += 1
+            if self.fault == "short_data_write" and self.write_packets == 2:
+                raise client.HIDWriteError("Short HID write; update stopped.")
             absolute = 0x3000 + self.address
             decoded = client.xor_image(data[:sub]) if self.address >= 0x200 else data[:sub]
             assert absolute >= 0x3000 and absolute + sub <= 0x10000
@@ -110,6 +112,9 @@ class SimulatedIAP:
                 self.response = b""  # data reached flash, ACK did not reach host
         elif command == 0x11:
             self.resets.append(sub)
+            if self.fault == "reset_disconnect":
+                # The half reboots before the host completes the report.
+                raise client.HIDWriteError("Short HID write; update stopped.")
         else:
             raise AssertionError(f"Unknown command {command:#x}")
 
@@ -160,6 +165,46 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual(transport.write_packets, 3)
         self.assertEqual(transport.flash[0x30B0:0x30B4], b"\xff" * 4)
         self.assertEqual(transport.resets, [])
+
+    def test_short_data_write_still_stops_before_commit(self):
+        transport = SimulatedIAP(fault="short_data_write")
+        with self.assertRaises(client.HIDWriteError):
+            client.program_application(client.IAP(transport), "left", make_image(), make_version())
+        self.assertEqual(transport.flash[0x30B0:0x30B4], b"\xff" * 4)
+        self.assertEqual(transport.resets, [])
+
+    def test_reset_disconnect_is_reported_not_raised(self):
+        transport = SimulatedIAP(fault="reset_disconnect")
+        self.assertFalse(client.IAP(transport).reset(True))
+        self.assertEqual(transport.resets, [0])
+        self.assertTrue(client.IAP(SimulatedIAP()).reset(False))
+
+    def test_enter_iap_waits_after_reset_disconnect(self):
+        transport = SimulatedIAP(fault="reset_disconnect")
+        transport.close = lambda: None
+        stock = {"side":"left","kind":"stock","serial_number":""}
+        boot = {"side":"left","kind":"iap","serial_number":""}
+        with patch.object(client,"HIDTransport",return_value=transport), \
+             patch.object(client,"devices",return_value=[boot]), patch.object(client.time,"sleep"):
+            self.assertEqual(client.enter_iap(stock), boot)
+        self.assertEqual(transport.resets, [0])
+
+    def test_enter_iap_fails_when_iap_never_appears(self):
+        transport = SimulatedIAP(fault="reset_disconnect")
+        transport.close = lambda: None
+        stock = {"side":"left","kind":"stock","serial_number":""}
+        with patch.object(client,"HIDTransport",return_value=transport), \
+             patch.object(client,"devices",return_value=[stock]), patch.object(client.time,"sleep"):
+            with self.assertRaisesRegex(client.InstallerError,"No firmware was erased"):
+                client.enter_iap(stock)
+
+    def test_application_start_is_confirmed_by_enumeration(self):
+        app = {"side":"left","kind":"stock"}
+        with patch.object(client,"devices",return_value=[app]), patch.object(client.time,"sleep"):
+            self.assertEqual(client.wait_started_application("left"), app)
+        with patch.object(client,"devices",return_value=[{"side":"left","kind":"iap"}]), patch.object(client.time,"sleep"):
+            with self.assertRaisesRegex(client.InstallerError,"still be in IAP"):
+                client.wait_started_application("left")
 
     def test_erase_timeout_stops_before_application_erase(self):
         transport = SimulatedIAP(fault="erase_timeout")
