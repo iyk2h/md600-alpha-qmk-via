@@ -7,7 +7,7 @@
 ## 시작
 
 1. Python.org의 **일반 CPython 3.14 macOS universal2**를 설치합니다. 지원 범위는 3.9–3.14입니다. Python 3.15와 free-threaded 빌드는 이 배포본에 포함된 HID 라이브러리로 지원하지 않습니다.
-2. 배포 ZIP의 `MD600_Alpha_Installer.app`을 응용 프로그램 폴더에 복사한 뒤 실행합니다. 소스에서는 `python3 macos/build_app.py`로 앱을 생성할 수 있습니다. 앱은 Terminal에서 메뉴를 엽니다. `Launch.command`를 직접 실행할 수도 있습니다.
+2. 배포 ZIP의 `MD600_Alpha_Installer.app`을 응용 프로그램 폴더에 복사한 뒤 실행합니다. ZIP에서는 `Launch.command`를 직접 열어도 됩니다. 소스에서는 저장소 최상위 폴더에서 `bash macos/Launch.command`를 실행합니다. 같은 위치에서 `python3 macos/build_app.py`로 앱을 생성할 수도 있으며, 이 명령은 실행 권한도 설정합니다. 앱은 Terminal에서 메뉴를 엽니다.
 3. 메뉴의 장치 목록·정보·백업부터 확인합니다. QMK 설치를 선택하면 공식 순정 복구 파일을 먼저 준비합니다.
 4. 한 번에 왼쪽 또는 오른쪽 하나를 USB로 Mac에 직접 연결합니다. 설치 시 화면에 나온 기기·이미지·백업 위치를 확인하고 해당 확인 문구를 입력합니다.
 
@@ -26,7 +26,7 @@ macOS에서 공식 ZIP은 기본 다운로드 도구 `/usr/bin/curl`로 받습�
 | 파일 | 용도 |
 |---|---|
 | `MD600_Alpha_Installer.app` | 소스·HID 라이브러리·L/R 펌웨어가 들어 있는 macOS Terminal 실행 앱 |
-| `Launch.command` | ZIP 폴더에서 직접 실행하는 메뉴 |
+| `Launch.command` | ZIP에서는 직접 여는 메뉴. 소스에서는 저장소 최상위에서 `bash macos/Launch.command`로 실행합니다. |
 | `Install_Dependencies.command` | Python 가상환경과 동봉한 HID 라이브러리만 준비 |
 | `software/alpha_installer.py` | 장치 조회·백업·설치·검증·재시작 CLI |
 | `software/prepare_stock.py` | 공식 ZIP 해시 확인, L/R 순정 복구 이미지 추출 |
