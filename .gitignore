@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+/dist/
+/qmk_reference/
+/macos/MD600_Alpha_Installer.app/
+
+# Vendor inputs and private device backups are not repository content.
+/official/
+/extracted/
+/macos/tests/stock_fixture/
+/backups/
+/stock-recovery/
+*.exe
+/photos/repair_image_urls.txt
+/bluetooth/bt_app_disasm.txt
+/bluetooth/bt_app_literals.json
+/matrix/HT32_memory_table_page16.txt
+/macos/tls_baseline.json
