@@ -1,0 +1,37 @@
+{
+  "execution_platform": "Linux",
+  "macos_runtime_tested": false,
+  "physical_usb_opened": false,
+  "hardware_flashing_performed": false,
+  "real_download_with_linux_curl_using_macos_command": {
+    "passed": true,
+    "bytes": 2950046,
+    "sha256": "1915f5432319bdf461ee17a18dc6eeebf1011f2c381c7ca72fa6a8f2e39eec4c"
+  },
+  "official_local_zip_and_revalidated_cache": {
+    "passed": true,
+    "archive_sha256": "1915f5432319bdf461ee17a18dc6eeebf1011f2c381c7ca72fa6a8f2e39eec4c",
+    "images": {
+      "left": {
+        "image": "stock-left-V1.02.06.bin",
+        "version_page": "stock-left-version-page.bin",
+        "image_sha256": "8bd1b6693ac239c824c81d1be314bbf94c954ed71cba6800a5066f0091521213",
+        "version_sha256": "b41a20d29143db6ea0c14aca2843d8257e83aaed343688efcf0d0bb5ed732927",
+        "version": "V1.02.06"
+      },
+      "right": {
+        "image": "stock-right-V1.02.00.bin",
+        "version_page": "stock-right-version-page.bin",
+        "image_sha256": "949fb3f3a9d17555eb7ea22c81dbc438b196df77b6753dd090a15209d10e3717",
+        "version_sha256": "89f81803c2d951e8455aa9380f0e0322fc876e27081d4569cf811d80206eb2e8",
+        "version": "V1.02.00"
+      }
+    }
+  },
+  "firmware_bytes_unchanged": true,
+  "firmware_hashes": {
+    "md600_alpha_right_EXPERIMENTAL.bin": "eb3c7b593ae3e4cd9fce0245fd33c4c12cc9d120bb4053008d5f2a0023d6cab0",
+    "md600_alpha_left_EXPERIMENTAL.bin": "ac4cef2e54df627ab7e9e23976d90c4a619a171ea22f2f86564ed3357bc54658"
+  },
+  "scope": "Recovery downloader only; system curl executed under Linux. This is not an actual macOS or hardware test."
+}
