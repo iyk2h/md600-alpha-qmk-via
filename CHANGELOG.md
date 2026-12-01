@@ -12,9 +12,12 @@ Installer 0.2.1 includes QMK firmware 0.2.0.
 - Add ten download regression tests, for 29 installer/download tests in total.
 - Document Python certificate setup and direct import of the official ZIP.
 - Record one user report of successful operation on an MD600 Alpha RGB.
+- Correct the hardware report on the same date: stock restoration required a separate procedure, and the DIP switches did not work.
+- Clarify that the report does not establish successful recovery through menu `6` or identify the separate recovery procedure.
+- Separate the reported DIP symptom from the existing QMK implementation limit.
 - Add English onboarding, contribution instructions, and structured hardware and bug reports for public distribution.
 
-The firmware bytes match 0.2.0. The user report did not include feature-level results or recovery tests.
+The firmware bytes match 0.2.0. This documentation correction does not change the binary versions. The separate recovery steps, menu `6` result, and firmware state during the transition were not supplied. No complete feature checklist was supplied.
 
 ## 0.2.0 · 2026-11-30
 

@@ -14,11 +14,20 @@ QMK firmware and VIA support for the Mistel MD600 Alpha RGB, with a macOS instal
 
 This project targets the MD600 Alpha RGB. Do not use these images on a plain MD600, MD600 V3, MD770, or another keyboard.
 
-On 2026-12-01, a user reported successful operation on an actual MD600 Alpha RGB. This is one device report. It does not include a feature checklist, operating system details, or device logs. See [hardware testing](docs/HARDWARE_TESTING.md) for the exact scope.
+On 2026-12-01, a user reported successful operation on an actual MD600 Alpha RGB. The user later reported two limits: stock restoration required a separate procedure, and the DIP switches did not work. This is one device report without a feature checklist, operating system details, or device logs. See [hardware testing](docs/HARDWARE_TESTING.md) for the exact scope.
 
 The project also includes ARM build results, software simulations, and 29 installer/download tests. These are separate from the device report. Interrupted-write recovery, battery calibration, and compatibility with other PCB revisions still need specific evidence.
 
 This is an unofficial, experimental port. It is not a Mistel release or an officially registered VIA keyboard.
+
+## Before you install
+
+| Item | Current status |
+|---|---|
+| Stock DIP switches | Their functions are not implemented in QMK. The user also reported nonworking switches, without specifying the firmware state during that observation. |
+| Stock recovery | The user needed a separate procedure. The report does not establish successful hardware recovery through menu `6`. |
+
+The separate recovery procedure, menu `6` result, and firmware state during the transition were not supplied. Do not assume a specific failure cause or recovery method from this report. Read [the recovery limits](#recover-after-an-error) before installing.
 
 ## Features and limits
 
@@ -81,6 +90,8 @@ Leave `MO(1)` on at least one Fn key. The USB IDs are local prototype values, no
 See [the firmware guide](firmware/README_KO.md) for the full keymap and build instructions.
 
 ## Recover after an error
+
+A user reported that stock restoration required a separate procedure. Its steps and the result of menu `6` were not supplied. The menu paths below describe the implemented recovery attempts, not a documented hardware recovery success.
 
 If writing is still in progress, keep the cable connected. After an error stops the operation, save its message and the `install-*.json` log. Do not select menu `8` after an interrupted write. It starts the current application without repairing it.
 
