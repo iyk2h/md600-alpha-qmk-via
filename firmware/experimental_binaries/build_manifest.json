@@ -1,0 +1,46 @@
+{
+  "status": "experimental; not hardware validated",
+  "package_version": "0.2.0",
+  "qmk_commit": "8ce2bbd33b9399e1beeb46a03ad27d022ce2416e",
+  "submodules": {
+    "lib/chibios": "6170ddf92d55be54c89b708d1882eea229edeb2c",
+    "lib/chibios-contrib": "5a9ad82b6ba4f649cdb800e8c2bbc9be2d3ce767"
+  },
+  "bluetooth_module": "keep original firmware unchanged",
+  "physical_flash_performed": false,
+  "left_via_layers": 4,
+  "left_settings_journal": [
+    "0xDC00",
+    "0xF000"
+  ],
+  "images": {
+    "left": {
+      "bytes": 37344,
+      "sha256": "ac4cef2e54df627ab7e9e23976d90c4a619a171ea22f2f86564ed3357bc54658",
+      "application_address": "0x3200",
+      "end_exclusive": "0xc3e0",
+      "initial_sp": "0x20000400",
+      "reset_vector": "0x3ce5",
+      "header_address": "0x3BF8",
+      "header_words": [
+        "0x4045200",
+        "0x34000001",
+        "0x20004"
+      ]
+    },
+    "right": {
+      "bytes": 27056,
+      "sha256": "eb3c7b593ae3e4cd9fce0245fd33c4c12cc9d120bb4053008d5f2a0023d6cab0",
+      "application_address": "0x3200",
+      "end_exclusive": "0x9bb0",
+      "initial_sp": "0x20000400",
+      "reset_vector": "0x3ce1",
+      "header_address": "0x3BF8",
+      "header_words": [
+        "0x4046080",
+        "0x34000001",
+        "0x20004"
+      ]
+    }
+  }
+}
