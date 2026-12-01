@@ -411,6 +411,12 @@ def stock_recovery_entry(side, stock_version=None):
         raise InstallerError(f"No verified {stock_version} stock image exists for the {side} half.") from exc
 
 
+def prepare_hint(stock_version):
+    if stock_version == "V1.02.04":
+        return "run prepare_stock.py --left-v1.02.04 or select V1.02.04 in menu item 6."
+    return "run prepare_stock.py or choose menu item 3."
+
+
 def require_stock_recovery(directory, side, stock_version=None):
     directory = Path(directory or data_directory()/"stock-recovery")
     name, image_digest, version_digest, version_name = stock_recovery_entry(side, stock_version)
@@ -418,9 +424,9 @@ def require_stock_recovery(directory, side, stock_version=None):
         image = (directory/name).read_bytes()
         version = (directory/version_name).read_bytes()
     except OSError as exc:
-        raise InstallerError("Prepare the official recovery files first: run prepare_stock.py or choose menu item 3.") from exc
+        raise InstallerError("Prepare the official recovery files first: " + prepare_hint(stock_version)) from exc
     if sha256(image) != image_digest or sha256(version) != version_digest:
-        raise InstallerError("Official recovery files failed SHA-256 validation. Run prepare_stock.py again.")
+        raise InstallerError("Official recovery files failed SHA-256 validation. Prepare them again: " + prepare_hint(stock_version))
     validate_image(image, side, image_digest, "restore")
     validate_version(version, side)
     return version
@@ -526,7 +532,7 @@ def enter_iap(info):
 def install(args):
     image = args.firmware.read_bytes()
     details = validate_image(image, args.side, args.sha256, args.purpose)
-    if args.stock_version and args.purpose != "restore":
+    if args.stock_version is not None and args.purpose != "restore":
         raise InstallerError("--stock-version applies only to stock restoration.")
     stock_version = args.stock_version if args.purpose == "restore" else None
     official_version = require_stock_recovery(args.recovery_dir, args.side, stock_version)

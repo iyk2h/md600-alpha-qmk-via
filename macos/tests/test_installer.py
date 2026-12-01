@@ -366,10 +366,28 @@ class InstallerTests(unittest.TestCase):
             base = ["install","--side","left","--firmware",str(firmware),"--purpose","restore"]
             self.assertEqual(client.main(base + ["--stock-version","V1.02.04"]), 1)
             self.assertEqual(client.main(base), 1)
-            qmk = ["install","--side","left","--firmware",str(firmware),"--stock-version","V1.02.04"]
-            with patch("sys.stderr", new_callable=io.StringIO) as error:
-                self.assertEqual(client.main(qmk), 1)
-            self.assertIn("only to stock restoration", error.getvalue())
+            for value in ("V1.02.04", ""):
+                qmk = ["install","--side","left","--firmware",str(firmware),"--stock-version",value]
+                with patch("sys.stderr", new_callable=io.StringIO) as error:
+                    self.assertEqual(client.main(qmk), 1)
+                self.assertIn("only to stock restoration", error.getvalue())
+
+    def test_missing_v10204_files_name_their_own_preparation(self):
+        with tempfile.TemporaryDirectory() as temp:
+            with self.assertRaisesRegex(client.InstallerError, "--left-v1.02.04"):
+                client.require_stock_recovery(temp, "left", "V1.02.04")
+
+    def test_menu_v10204_does_not_need_the_default_archive(self):
+        menu = importlib.import_module("menu")
+        item = {"image":"stock-left-V1.02.04.bin","image_sha256":"a"*64,"version":"V1.02.04"}
+        with patch("builtins.input", side_effect=["l", "2"]), patch("builtins.print"), \
+             patch.object(menu.prepare_stock,"prepare",side_effect=AssertionError("2024 archive must not be needed")), \
+             patch.object(menu.prepare_stock,"prepare_left_v10204",return_value=(Path("/r"), item)), \
+             patch.object(menu.client,"main",return_value=0) as run:
+            self.assertEqual(menu.restore_stock(), 0)
+        command = run.call_args.args[0]
+        self.assertEqual(command[command.index("--stock-version") + 1], "V1.02.04")
+        self.assertEqual(command[command.index("--purpose") + 1], "restore")
 
     def test_non_mac_physical_access_refused(self):
         with patch.object(client.sys,"platform","linux"):

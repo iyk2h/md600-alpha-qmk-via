@@ -4,7 +4,7 @@
 
 설치 도구는 **0.2.1 (2026-12-01)**이며, 포함된 실험용 QMK 펌웨어는 **0.2.0**입니다. 이번 수정은 공식 복구 파일 다운로드와 오류 안내에 적용됩니다.
 
-이 프로그램은 **MD600 Alpha RGB 왼쪽·오른쪽의 원래 IAP 부트로더**에 접근합니다. 포함된 QMK 펌웨어와 Mac 도구는 실험용입니다. 2026-12-01에 MD600 Alpha RGB 실기기 동작 성공 보고 1건을 받았습니다. 후속 상세 보고에서 메뉴 6은 양쪽을 쓰고 검증했습니다. 왼쪽 V1.02.06에서는 DIP 1(Mac 배열)이 동작하지 않았고, 원래 버전 V1.02.04를 쓰자 동작했습니다.
+이 프로그램은 **MD600 Alpha RGB 왼쪽·오른쪽의 원래 IAP 부트로더**에 접근합니다. 포함된 QMK 펌웨어와 Mac 도구는 실험용입니다. 2026-12-01에 MD600 Alpha RGB 실기기 동작 성공 보고 1건을 받았습니다. 후속 상세 보고에서 메뉴 6이 양쪽 앱을 쓰고 IAP 검사를 통과했습니다(왼쪽은 앱 시작 단계에서 멈춰 부팅 후 확인을 수동으로 했습니다). 왼쪽 V1.02.06에서는 DIP 1(Mac 배열)이 동작하지 않았고, 원래 버전 V1.02.04를 쓰자 동작했습니다.
 
 현재 QMK 포트에는 순정 DIP 기능이 구현되어 있지 않습니다. 이 결과는 키보드 1대의 결과입니다. [실기기 보고 범위](https://github.com/yangbooom/md600-alpha-qmk-via/blob/main/docs/HARDWARE_TESTING.md)를 참고하세요. 자동 파일 분석, 파이썬 구문 검사와 모의 HID 전송 검사는 Linux에서 수행했습니다. 이 문서의 설치 완료 표시는 도구가 실제로 받은 응답에 따라 결정됩니다.
 
@@ -43,7 +43,7 @@
 
 **3 공식 복구 파일 준비**는 Archisite의 [공식 Alpha RGB BT ZIP](https://archisite.co.jp/wp-content/uploads/2024/02/MD600-Alpha-RGB-BT-FW-20240126.zip)을 내려받습니다. 전체 ZIP, 좌우 EXE, 추출한 앱 이미지를 각각 고정 SHA-256으로 검사합니다. EXE는 데이터로만 읽습니다. 왼쪽 V1.02.06과 오른쪽 V1.02.00의 앱 및 해당 버전 메타데이터만 추출하며, Nordic 이미지는 추출하거나 쓰지 않습니다.
 
-메뉴 6에서 왼쪽 V1.02.04를 고르면 [2023-09 공식 ZIP](https://archisite.co.jp/wp-content/uploads/2024/02/MD600-Alpha-RGB-BT-FW-20230921.zip)도 같은 방식으로 내려받고 검사합니다. CLI에서는 `python3 prepare_stock.py --left-v1.02.04`로 준비합니다.
+메뉴 6에서 왼쪽 V1.02.04를 고르면 [2023-09 공식 ZIP](https://archisite.co.jp/wp-content/uploads/2024/02/MD600-Alpha-RGB-BT-FW-20230921.zip)도 같은 방식으로 내려받고 검사합니다. CLI에서는 패키지 루트에서 `python3 macos/software/prepare_stock.py --left-v1.02.04`로 준비합니다.
 
 0.2.1의 macOS 다운로드는 `/usr/bin/curl`을 사용합니다. HTTPS 인증서를 검증하며, 리다이렉트도 HTTPS만 허용합니다. 전송 제한 시간은 45초입니다. 다운로드나 파일 검증에 실패하면 준비를 중단합니다. 이 메뉴는 USB 장치를 열거나 키보드 펌웨어를 변경하지 않습니다.
 
@@ -124,7 +124,7 @@ VIA에서 키를 바꾼 뒤 잠시 기다려 저장을 마칩니다. 다시 도�
 
 ## 6. 중단 또는 복구
 
-한 실기기에서 메뉴 6은 양쪽을 쓰고 검증했습니다. 그 뒤 DIP 1(Mac 배열)을 쓰려면 왼쪽을 V1.02.04로 다시 써야 했습니다. 다음 내용은 메뉴 6에 구현한 복구 경로입니다.
+한 실기기에서 메뉴 6이 양쪽 앱을 쓰고 IAP 검사를 통과했습니다(왼쪽은 앱 시작 단계에서 멈춰 부팅 후 확인을 수동으로 했습니다). 그 뒤 DIP 1(Mac 배열)을 쓰려면 왼쪽을 V1.02.04로 다시 써야 했습니다. 다음 내용은 메뉴 6에 구현한 복구 경로입니다.
 
 설치 중 케이블 분리, 시간 초과, CRC 불일치, 읽기 불일치가 발생하면 Terminal의 오류와 해당 백업 폴더의 `install-*.json`을 보관합니다. 실패 직후 무조건 앱 시작을 요청하지 마세요.
 
@@ -147,7 +147,7 @@ USB에서 IAP도 QMK도 전혀 보이지 않으면 이 소프트웨어만으로 
 "/path/to/runtime/bin/python3" macos/software/alpha_installer.py install --side left --firmware firmware/experimental_binaries/md600_alpha_left_EXPERIMENTAL.bin --sha256 MANIFEST_SHA256 --reboot
 ```
 
-CLI의 `install`은 기본적으로 마지막에 IAP 상태를 유지합니다. `--reboot`를 붙여야 앱 시작과 QMK 읽기 검증을 진행합니다. IAP에서 버전 읽기를 지원하지 않고 재시작도 요청하지 않았다면 로그의 `complete`는 `false`로 남습니다. `--backup`은 이전의 완료된 백업 폴더를 지정할 때 사용합니다. `--purpose restore`는 고정 해시가 맞는 공식 순정 이미지만 허용합니다. 왼쪽을 V1.02.04로 복구하려면 `prepare_stock.py --left-v1.02.04`로 파일을 준비한 뒤 `--purpose restore --stock-version V1.02.04`를 함께 지정합니다. 사용 가능한 옵션은 `--help`로 확인할 수 있습니다.
+CLI의 `install`은 기본적으로 마지막에 IAP 상태를 유지합니다. `--reboot`를 붙여야 앱 시작과 QMK 읽기 검증을 진행합니다. IAP에서 버전 읽기를 지원하지 않고 재시작도 요청하지 않았다면 로그의 `complete`는 `false`로 남습니다. `--backup`은 이전의 완료된 백업 폴더를 지정할 때 사용합니다. `--purpose restore`는 고정 해시가 맞는 공식 순정 이미지만 허용합니다. 왼쪽을 V1.02.04로 복구하려면 `macos/software/prepare_stock.py --left-v1.02.04`로 파일을 준비한 뒤 `--purpose restore --stock-version V1.02.04`를 함께 지정합니다. 사용 가능한 옵션은 `--help`로 확인할 수 있습니다.
 
 ## 삭제
 

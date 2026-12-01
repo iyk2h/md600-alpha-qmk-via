@@ -7,7 +7,7 @@ body{margin:0;background:#f5f5f2;color:#202925;font:17px/1.75 -apple-system,Blin
 <div class="label">MISTEL MD600 ALPHA RGB · 패키지 0.2.1</div>
 <h1>VIA와 Bluetooth를 위한<br>펌웨어 · Mac 설치 가이드</h1>
 <p>좌·우 QMK 펌웨어, VIA 4레이어, RGB, 저장 기능과 macOS 설치·복구 도구를 묶었습니다. Bluetooth는 원래의 Nordic 모듈을 유지합니다.</p>
-<div class="notice"><strong>실기기 동작 성공과 함께 복구·DIP 제한이 보고되었습니다.</strong><br>2026-12-01 동일 사용자 보고 1건입니다. 순정 펌웨어 복구에는 별도 절차가 필요했고 DIP 스위치는 동작하지 않았다고 보고했습니다. 현재 QMK 포트에는 순정 DIP 기능이 구현되어 있지 않습니다. 별도 복구의 정확한 방법과 메뉴 6의 결과, DIP 확인 당시 펌웨어 상태는 제공되지 않았습니다. 메뉴 6의 실물 복구 성공이나 전체 기능 검증으로 해석하지 마십시오. <a href="docs/HARDWARE_TESTING.md">확인 범위</a>를 읽어 주세요. 일반 MD600·MD770용이 아니며, 제조사 공식 펌웨어나 정식 VIA 등록 제품도 아닙니다.</div>
+<div class="notice"><strong>실기기 동작 성공과 함께 복구·DIP 결과가 보고되었습니다.</strong><br>2026-12-01 키보드 1대의 보고입니다. 메뉴 6이 양쪽 앱을 쓰고 IAP 검사를 통과했습니다(왼쪽은 앱 시작 단계에서 멈춰 부팅 후 확인을 수동으로 했습니다). 왼쪽 V1.02.06에서는 DIP 1(Mac 배열)이 동작하지 않았고, 원래 버전 V1.02.04를 쓰자 동작했습니다. 현재 QMK 포트에는 순정 DIP 기능이 구현되어 있지 않습니다. 전체 기능 검증으로 해석하지 마십시오. <a href="docs/HARDWARE_TESTING.md">확인 범위</a>를 읽어 주세요. 일반 MD600·MD770용이 아니며, 제조사 공식 펌웨어나 정식 VIA 등록 제품도 아닙니다.</div>
 <div class="files"><strong>먼저 찾을 파일</strong><p><code>macos/MD600_Alpha_Installer.app</code> — Mac 실행 앱<br><code>firmware/via/md600_alpha_rgb_v3.json</code> — VIA 정의<br><a href="README_KO.md">전체 사용 가이드</a> · <a href="macos/docs/MACOS_GUIDE_KO.md">Mac 설치·복구 상세</a> · <a href="firmware/README_KO.md">기능·키맵·소스</a> · <a href="HARDWARE_KO.md">칩·배선 근거</a> · <a href="VALIDATION_KO.md">검증 결과</a></p></div>
 <h2>1. Mac 실행 준비</h2>
 <ol><li>ZIP 전체를 압축 해제합니다. 앱만 Applications로 복사해도 내부 펌웨어와 의존성은 같이 이동합니다.</li>
@@ -42,8 +42,8 @@ body{margin:0;background:#f5f5f2;color:#202925;font:17px/1.75 -apple-system,Blin
 </tbody></table>
 <p>3분간 입력이 없으면 조명을 끄고 4ms 간격으로 키를 스캔합니다. 키 입력으로 복귀합니다. 순정 깊은 절전과 같은 소비전력·사용 시간은 검증하지 않았습니다. 잔량은 ADC 기반 추정치이며 ADC 장애 시 Bluetooth 화면에 마지막 값이 남을 수 있습니다.</p>
 <h2>5. 순정 복구와 한계</h2>
-<p>사용자는 순정 복구에 별도 절차가 필요했다고 보고했습니다. 구체적인 절차·도구·최종 결과와 메뉴 6의 결과는 아직 제공되지 않았습니다. 아래는 도구에 구현된 복구 시도 경로이며, 이 사례에서 성공한 복구 방법으로 확인된 것은 아닙니다.</p>
-<p>메뉴 <strong>6 · 공식 순정 펌웨어 복구</strong>는 L V1.02.06 / R V1.02.00을 사용합니다. 사용자의 원래 버전과 반드시 같지는 않습니다. 왼쪽 순정 앱이 VIA 저장 영역을 덮으므로 설정이 초기화됩니다. 양쪽 프로토콜이 맞도록 좌·우를 같은 계열로 복구합니다.</p>
+<p>한 실기기에서 메뉴 6이 양쪽 앱을 쓰고 IAP 검사를 통과했습니다(왼쪽은 앱 시작 단계에서 멈춰 부팅 후 확인을 수동으로 했습니다). 그 뒤 DIP 1을 쓰려면 왼쪽을 V1.02.04로 다시 써야 했습니다.</p>
+<p>메뉴 <strong>6 · 공식 순정 펌웨어 복구</strong>는 R V1.02.00과 L V1.02.06(기본)을 사용합니다. 왼쪽은 2023-09 공식 배포본의 V1.02.04도 고를 수 있습니다(0.2.1 이후 소스). 사용자의 원래 버전과 반드시 같지는 않습니다. 왼쪽 순정 앱이 VIA 저장 영역을 덮으므로 설정이 초기화됩니다. 양쪽 프로토콜이 맞도록 좌·우를 같은 계열로 복구합니다.</p>
 <p>복구 쓰기는 IAP가 USB로 나타나야 진행됩니다. 왼쪽 설정 저장 오류 <code>maintenance_error=5</code>가 있으면 QMK에서 IAP 진입이 거절될 수 있습니다. USB로 전혀 인식되지 않는 고장까지 자동 복구한다고 주장하지 않습니다. 최초 순정 백업은 전체 flash dump가 아닙니다. 실기기 동작 보고에는 전원 차단이나 실패 후 복구 시험 기록이 포함되지 않았습니다.</p>
 <footer>2026-12-01 · 소스와 기능별 근거, SHA-256, 실제 시험 결과를 함께 제공합니다. 상세 범위는 <a href="VALIDATION_KO.md">검증 기록</a>을 확인하십시오.</footer>
 </main></body></html>

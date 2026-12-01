@@ -149,7 +149,11 @@ def prepare_left_v10204(destination=None, archive_path=None):
         print("2023-09 공식 Alpha 배포본을 내려받고 SHA-256을 확인합니다. EXE는 실행하지 않습니다.", flush=True)
         archive = download_archive(source["url"], source["archive_bytes"])
     image, version = extract_left_v10204(archive)
-    cached.write_bytes(archive)
+    if archive_path or not cached.exists():
+        # Write a full copy first, so that an interrupted write keeps the old cache.
+        partial = cached.with_suffix(".partial")
+        partial.write_bytes(archive)
+        partial.replace(cached)
     item = {"image":f"stock-left-{source['version']}.bin",
             "version_page":f"stock-left-{source['version']}-version-page.bin",
             "image_sha256":sha256(image), "version_sha256":sha256(version),

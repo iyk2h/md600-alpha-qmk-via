@@ -48,10 +48,11 @@ def left_stock_prompt():
 def restore_stock():
     side = side_prompt()
     stock_version = left_stock_prompt() if side == "left" else None
-    directory, manifest = prepare_stock.prepare()
-    item = manifest["images"][side]
     if stock_version:
-        directory, item = prepare_stock.prepare_left_v10204(directory)
+        directory, item = prepare_stock.prepare_left_v10204()
+    else:
+        directory, manifest = prepare_stock.prepare()
+        item = manifest["images"][side]
     print("공식 순정 버전으로 복구합니다: "+item["version"])
     if side == "left":
         print("왼쪽 순정 펌웨어는 QMK/VIA 저장 영역도 덮어씁니다. 기존 VIA 설정은 초기화됩니다.")

@@ -25,7 +25,7 @@ This is an unofficial, experimental port. It is not a Mistel release or an offic
 | Item | Current status |
 |---|---|
 | Stock DIP switches | Their functions are not implemented in QMK. On stock firmware, switch 1 (Mac layout) did not work with left V1.02.06 and worked with left V1.02.04. |
-| Stock recovery | Menu `6` wrote and verified both halves. The separate procedure was a left V1.02.04 write, which menu `6` now offers. |
+| Stock recovery | Menu `6` wrote both halves and passed the IAP checks. The left half stopped at application start, so the check after boot was manual. The separate procedure was a left V1.02.04 write, which menu `6` now offers. |
 
 These results come from one keyboard. Read [the recovery limits](#recover-after-an-error) before installing.
 
@@ -91,7 +91,7 @@ See [the firmware guide](firmware/README_KO.md) for the full keymap and build in
 
 ## Recover after an error
 
-On one keyboard, menu `6` wrote and verified both halves. The left half then needed V1.02.04 for DIP 1. The menu paths that follow describe the implemented recovery steps.
+On one keyboard, menu `6` wrote both halves and passed the IAP checks. The left half then needed V1.02.04 for DIP 1. The menu paths that follow describe the implemented recovery steps.
 
 If writing is still in progress, keep the cable connected. After an error stops the operation, save its message and the `install-*.json` log. Do not select menu `8` after an interrupted write. It starts the current application without repairing it.
 
@@ -102,7 +102,7 @@ If writing is still in progress, keep the cable connected. After an error stops 
 | Left `maintenance_error=5` | The failed settings flush blocks IAP restart. Save menu `2` output before further action. |
 | No app or IAP accessible by USB | This package does not provide a proven software-only recovery path. |
 
-Recovery uses stock right V1.02.00 and left V1.02.06 by default. For the left half, menu `6` also offers V1.02.04 from the official 2023-09 ZIP. On one keyboard, DIP 1 (Mac layout) worked only on V1.02.04. These versions can differ from your original installation. Left stock recovery erases VIA settings. Keep both halves on the same firmware family.
+Recovery uses stock right V1.02.00 and left V1.02.06 by default. For the left half, menu `6` also offers V1.02.04 from the official 2023-09 ZIP. On one keyboard, DIP 1 (Mac layout) worked only on V1.02.04. This choice is in the source after release 0.2.1. The 0.2.1 release ZIP does not have it. These versions can differ from your original installation. Left stock recovery erases VIA settings. Keep both halves on the same firmware family.
 
 Backups and logs are under `~/Library/Application Support/MD600 Alpha/backups/`. Recovery files are under `~/Library/Application Support/MD600 Alpha/stock-recovery/`.
 

@@ -13,7 +13,7 @@ Installer/package versions and firmware versions are listed separately.
 - Download the 2023-09 Archisite ZIP for V1.02.04 with the same HTTPS client and pinned size and SHA-256 checks as the default ZIP.
 - Add `prepare_stock.py --left-v1.02.04` and `alpha_installer.py install --stock-version V1.02.04` for the CLI.
 - Record a detailed hardware follow-up. On one keyboard, DIP 1 (Mac layout) did not swap the left Windows and Alt keys on left V1.02.06. The swap worked again after a write of the original V1.02.04.
-- Add four regression tests for the version choice and the second archive.
+- Add seven regression tests for the version choice, the second archive, and its cache.
 
 ## 0.2.1 · 2026-12-01
 

@@ -142,6 +142,20 @@ class RecoveryDownloadTests(unittest.TestCase):
         self.assertEqual(command[command.index("--max-filesize") + 1], str(source["archive_bytes"]))
         self.assertTrue(source["url"].startswith("https://archisite.co.jp/"))
 
+    def test_left_v10204_valid_cache_is_not_rewritten(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            cached = root/prepare_stock.LEFT_V10204["cache"]
+            cached.write_bytes(b"cached archive")
+            with patch.object(prepare_stock,"extract_left_v10204",return_value=(b"image", b"version")), \
+                 patch.object(prepare_stock,"download_archive",side_effect=AssertionError("no network")), \
+                 patch.object(Path,"write_bytes",autospec=True,side_effect=Path.write_bytes) as write:
+                prepare_stock.prepare_left_v10204(root)
+            written = [call.args[0].name for call in write.call_args_list]
+            self.assertNotIn(cached.name, written)
+            self.assertFalse(any(name.endswith(".partial") for name in written))
+            self.assertEqual(cached.read_bytes(), b"cached archive")
+
     def test_left_v10204_changed_archive_is_not_cached(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
