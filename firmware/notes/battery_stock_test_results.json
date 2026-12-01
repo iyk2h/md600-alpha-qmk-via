@@ -1,0 +1,143 @@
+{
+  "method": "Actual stock Thumb ADC initializer versus cross-compiled production C in Unicorn; inert MMIO",
+  "hardware_access": false,
+  "stock_function": "L:0x33E4",
+  "passed": true,
+  "stock_initialization_writes": [
+    [
+      "0x400b0000",
+      "0x0"
+    ],
+    [
+      "0x400b0008",
+      "0x0"
+    ],
+    [
+      "0x400b000c",
+      "0x0"
+    ],
+    [
+      "0x400b0004",
+      "0x1"
+    ],
+    [
+      "0x40022020",
+      "0x2"
+    ],
+    [
+      "0x40088030",
+      "0x1000000"
+    ],
+    [
+      "0x40088028",
+      "0x60000"
+    ],
+    [
+      "0x40010004",
+      "0x0"
+    ],
+    [
+      "0x40010000",
+      "0x0"
+    ],
+    [
+      "0x40010020",
+      "0x10"
+    ],
+    [
+      "0x40010070",
+      "0x1"
+    ],
+    [
+      "0x40010080",
+      "0x4"
+    ]
+  ],
+  "port_initialization_writes": [
+    [
+      "0x40088030",
+      "0x1000000"
+    ],
+    [
+      "0x40088028",
+      "0x60000"
+    ],
+    [
+      "0x400b0000",
+      "0x0"
+    ],
+    [
+      "0x400b0004",
+      "0x1"
+    ],
+    [
+      "0x400b0008",
+      "0x0"
+    ],
+    [
+      "0x400b000c",
+      "0x0"
+    ],
+    [
+      "0x400b0010",
+      "0x0"
+    ],
+    [
+      "0x400b0014",
+      "0x0"
+    ],
+    [
+      "0x40022020",
+      "0x2"
+    ],
+    [
+      "0x40010000",
+      "0x0"
+    ],
+    [
+      "0x40010004",
+      "0x0"
+    ],
+    [
+      "0x40010020",
+      "0x10"
+    ],
+    [
+      "0x40010070",
+      "0x1"
+    ],
+    [
+      "0x40010080",
+      "0x0"
+    ],
+    [
+      "0x4001008c",
+      "0x0"
+    ]
+  ],
+  "equivalent_register_addresses": [
+    "0x400b0000",
+    "0x400b0004",
+    "0x400b0008",
+    "0x400b000c",
+    "0x40022020",
+    "0x40088030",
+    "0x40088028",
+    "0x40010004",
+    "0x40010000",
+    "0x40010020",
+    "0x40010070"
+  ],
+  "intentional_difference": "ADCIER=0 for foreground raw-status polling; stock ADCIER=4 and NVIC IRQ8 enable",
+  "additional_checks": [
+    "start sequence",
+    "19ms not timed out",
+    "20ms deadline",
+    "valid sample and estimated percent",
+    "three-invalid-sample expiry",
+    "recovery",
+    "uint32 time wrap",
+    "preserve unrelated pins/clock fields"
+  ],
+  "limitations": "ADC completion is injected; no analog circuit, calibration, charge/load behavior or physical sample timing is emulated"
+}

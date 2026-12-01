@@ -1,0 +1,3504 @@
+{
+  "method": "Stock Thumb code execution in Unicorn with inert emulated MMIO; no hardware test",
+  "load_base": "0x3200",
+  "sources": {
+    "L": {
+      "file": "alpha_MD600_Alpha_L_V1.02.06.payload.dat",
+      "sha256": "8bd1b6693ac239c824c81d1be314bbf94c954ed71cba6800a5066f0091521213",
+      "gpio_initializer": "0x3664"
+    },
+    "R": {
+      "file": "alpha_MD600_Alpha_R_V1.02.00.payload.dat",
+      "sha256": "949fb3f3a9d17555eb7ea22c81dbc438b196df77b6753dd090a15209d10e3717",
+      "gpio_initializer": "0x3564"
+    }
+  },
+  "observations": [
+    {
+      "record_address": "0xe058",
+      "record_bytes": [
+        1,
+        11,
+        56,
+        4,
+        0,
+        1,
+        68
+      ],
+      "pin": "PB11",
+      "modes": [
+        2
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 1
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x1000"
+        }
+      ],
+      "side": "L",
+      "sequence": "startup"
+    },
+    {
+      "record_address": "0xe058",
+      "record_bytes": [
+        1,
+        11,
+        56,
+        4,
+        0,
+        1,
+        68
+      ],
+      "pin": "PB11",
+      "modes": [
+        2,
+        1
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 1
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x1000"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_startup"
+    },
+    {
+      "record_address": "0xe058",
+      "record_bytes": [
+        1,
+        11,
+        56,
+        4,
+        0,
+        1,
+        68
+      ],
+      "pin": "PB11",
+      "modes": [
+        2,
+        0
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 1
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3732",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3738",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3748",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 0,
+          "pc": "0x376a",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "disabled_after_startup"
+    },
+    {
+      "record_address": "0xe058",
+      "record_bytes": [
+        1,
+        11,
+        56,
+        4,
+        0,
+        1,
+        68
+      ],
+      "pin": "PB11",
+      "modes": [
+        2,
+        0,
+        1
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 1
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x1000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3732",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3738",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3748",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 0,
+          "pc": "0x376a",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x1000"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_disable"
+    },
+    {
+      "record_address": "0xe05f",
+      "record_bytes": [
+        1,
+        13,
+        5,
+        1,
+        0,
+        1,
+        148
+      ],
+      "pin": "PB13",
+      "modes": [
+        2
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": true,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 1
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x36ee",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36fe",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x100000"
+        }
+      ],
+      "side": "L",
+      "sequence": "startup"
+    },
+    {
+      "record_address": "0xe05f",
+      "record_bytes": [
+        1,
+        13,
+        5,
+        1,
+        0,
+        1,
+        148
+      ],
+      "pin": "PB13",
+      "modes": [
+        2,
+        1
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": true,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 1
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x36ee",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36fe",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x100000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36ee",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36fe",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x100000"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_startup"
+    },
+    {
+      "record_address": "0xe05f",
+      "record_bytes": [
+        1,
+        13,
+        5,
+        1,
+        0,
+        1,
+        148
+      ],
+      "pin": "PB13",
+      "modes": [
+        2,
+        0
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": false,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 1
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x36ee",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36fe",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x100000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x100000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x371c",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x376a",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "disabled_after_startup"
+    },
+    {
+      "record_address": "0xe05f",
+      "record_bytes": [
+        1,
+        13,
+        5,
+        1,
+        0,
+        1,
+        148
+      ],
+      "pin": "PB13",
+      "modes": [
+        2,
+        0,
+        1
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": true,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 1
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x36ee",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36fe",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x100000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x100000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x371c",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x376a",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36ee",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36fe",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x2000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x4002202c",
+          "size": 4,
+          "value": "0x100000"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_disable"
+    },
+    {
+      "record_address": "0xe066",
+      "record_bytes": [
+        0,
+        11,
+        5,
+        1,
+        0,
+        1,
+        148
+      ],
+      "pin": "PA11",
+      "modes": [
+        2
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": true,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x36ee",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36fe",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "startup"
+    },
+    {
+      "record_address": "0xe066",
+      "record_bytes": [
+        0,
+        11,
+        5,
+        1,
+        0,
+        1,
+        148
+      ],
+      "pin": "PA11",
+      "modes": [
+        2,
+        1
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": true,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x36ee",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36fe",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36ee",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36fe",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_startup"
+    },
+    {
+      "record_address": "0xe066",
+      "record_bytes": [
+        0,
+        11,
+        5,
+        1,
+        0,
+        1,
+        148
+      ],
+      "pin": "PA11",
+      "modes": [
+        2,
+        0
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": false,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x36ee",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36fe",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x371c",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x376a",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "disabled_after_startup"
+    },
+    {
+      "record_address": "0xe066",
+      "record_bytes": [
+        0,
+        11,
+        5,
+        1,
+        0,
+        1,
+        148
+      ],
+      "pin": "PA11",
+      "modes": [
+        2,
+        0,
+        1
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": true,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x36ee",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36fe",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x371c",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x376a",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36ee",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36fe",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_disable"
+    },
+    {
+      "record_address": "0xe06d",
+      "record_bytes": [
+        0,
+        15,
+        29,
+        1,
+        0,
+        1,
+        146
+      ],
+      "pin": "PA15",
+      "modes": [
+        2
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": true,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": true,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x3782",
+          "address": "0x400b0028",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x3792",
+          "address": "0x400b0010",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b0014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "startup"
+    },
+    {
+      "record_address": "0xe06d",
+      "record_bytes": [
+        0,
+        15,
+        29,
+        1,
+        0,
+        1,
+        146
+      ],
+      "pin": "PA15",
+      "modes": [
+        2,
+        1
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": true,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": true,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x3782",
+          "address": "0x400b0028",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x3792",
+          "address": "0x400b0010",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b0014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x3792",
+          "address": "0x400b0010",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37b4",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37d8",
+          "address": "0x400b0014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37de",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_startup"
+    },
+    {
+      "record_address": "0xe06d",
+      "record_bytes": [
+        0,
+        15,
+        29,
+        1,
+        0,
+        1,
+        146
+      ],
+      "pin": "PA15",
+      "modes": [
+        2,
+        0
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": true,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": true,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x3782",
+          "address": "0x400b0028",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x3792",
+          "address": "0x400b0010",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b0014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x371c",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3754",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x991a",
+          "address": "0x40022004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3644",
+          "address": "0x40024050",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3652",
+          "address": "0x40024054",
+          "size": 4,
+          "value": "0x8000"
+        }
+      ],
+      "side": "L",
+      "sequence": "disabled_after_startup"
+    },
+    {
+      "record_address": "0xe06d",
+      "record_bytes": [
+        0,
+        15,
+        29,
+        1,
+        0,
+        1,
+        146
+      ],
+      "pin": "PA15",
+      "modes": [
+        2,
+        0,
+        1
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": true,
+        "pull_up": true,
+        "pull_down": false,
+        "open_drain": true,
+        "drive_strength_field": 0,
+        "output_latch_high": false,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x3782",
+          "address": "0x400b0028",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x3792",
+          "address": "0x400b0010",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b0014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x371c",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3754",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x991a",
+          "address": "0x40022004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3644",
+          "address": "0x40024050",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 0,
+          "pc": "0x3652",
+          "address": "0x40024054",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x3792",
+          "address": "0x400b0010",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b0008",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b000c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37b4",
+          "address": "0x400b0004",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37d8",
+          "address": "0x400b0014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37de",
+          "address": "0x400b0000",
+          "size": 4,
+          "value": "0x8000"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x40022024",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_disable"
+    },
+    {
+      "record_address": "0xe074",
+      "record_bytes": [
+        2,
+        1,
+        56,
+        0,
+        0,
+        1,
+        148
+      ],
+      "pin": "PC1",
+      "modes": [
+        2
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b4024",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022030",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "startup"
+    },
+    {
+      "record_address": "0xe074",
+      "record_bytes": [
+        2,
+        1,
+        56,
+        0,
+        0,
+        1,
+        148
+      ],
+      "pin": "PC1",
+      "modes": [
+        2,
+        1
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b4024",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022030",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x40022030",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_startup"
+    },
+    {
+      "record_address": "0xe074",
+      "record_bytes": [
+        2,
+        1,
+        56,
+        0,
+        0,
+        1,
+        148
+      ],
+      "pin": "PC1",
+      "modes": [
+        2,
+        0
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b4024",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022030",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x40022030",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x371c",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98fa",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x376a",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "disabled_after_startup"
+    },
+    {
+      "record_address": "0xe074",
+      "record_bytes": [
+        2,
+        1,
+        56,
+        0,
+        0,
+        1,
+        148
+      ],
+      "pin": "PC1",
+      "modes": [
+        2,
+        0,
+        1
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b4024",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022030",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x40022030",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x371c",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98fa",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x376a",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x2"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x40022030",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_disable"
+    },
+    {
+      "record_address": "0xe0d3",
+      "record_bytes": [
+        1,
+        4,
+        56,
+        2,
+        0,
+        1,
+        12
+      ],
+      "pin": "PB4",
+      "modes": [
+        2
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022028",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "startup"
+    },
+    {
+      "record_address": "0xe0d3",
+      "record_bytes": [
+        1,
+        4,
+        56,
+        2,
+        0,
+        1,
+        12
+      ],
+      "pin": "PB4",
+      "modes": [
+        2,
+        1
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022028",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x377e",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x40022028",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_startup"
+    },
+    {
+      "record_address": "0xe0d3",
+      "record_bytes": [
+        1,
+        4,
+        56,
+        2,
+        0,
+        1,
+        12
+      ],
+      "pin": "PB4",
+      "modes": [
+        2,
+        0
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": true,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022028",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x40022028",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x371c",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98f2",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 0,
+          "pc": "0x376a",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "disabled_after_startup"
+    },
+    {
+      "record_address": "0xe0d3",
+      "record_bytes": [
+        1,
+        4,
+        56,
+        2,
+        0,
+        1,
+        12
+      ],
+      "pin": "PB4",
+      "modes": [
+        2,
+        0,
+        1
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x377e",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 2,
+          "pc": "0x98d0",
+          "address": "0x40022028",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98d0",
+          "address": "0x40022028",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x371c",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x98f2",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 0,
+          "pc": "0x376a",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x377e",
+          "address": "0x400b2024",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37ac",
+          "address": "0x400b2010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98e8",
+          "address": "0x400b2008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98fa",
+          "address": "0x400b200c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37b4",
+          "address": "0x400b2004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37d8",
+          "address": "0x400b2014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x37de",
+          "address": "0x400b2000",
+          "size": 4,
+          "value": "0x10"
+        },
+        {
+          "mode": 1,
+          "pc": "0x98d0",
+          "address": "0x40022028",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "L",
+      "sequence": "run_after_disable"
+    },
+    {
+      "record_address": "0xaaac",
+      "record_bytes": [
+        2,
+        11,
+        56,
+        2,
+        0,
+        1,
+        12
+      ],
+      "pin": "PC11",
+      "modes": [
+        2
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x367e",
+          "address": "0x400b4024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c7c",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c8e",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c64",
+          "address": "0x40022034",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "R",
+      "sequence": "startup"
+    },
+    {
+      "record_address": "0xaaac",
+      "record_bytes": [
+        2,
+        11,
+        56,
+        2,
+        0,
+        1,
+        12
+      ],
+      "pin": "PC11",
+      "modes": [
+        2,
+        1
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x367e",
+          "address": "0x400b4024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c7c",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c8e",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c64",
+          "address": "0x40022034",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x367e",
+          "address": "0x400b4024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x7c7c",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x7c8e",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 1,
+          "pc": "0x7c64",
+          "address": "0x40022034",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "R",
+      "sequence": "run_after_startup"
+    },
+    {
+      "record_address": "0xaaac",
+      "record_bytes": [
+        2,
+        11,
+        56,
+        2,
+        0,
+        1,
+        12
+      ],
+      "pin": "PC11",
+      "modes": [
+        2,
+        0
+      ],
+      "state": {
+        "direction_output": false,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": true,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x367e",
+          "address": "0x400b4024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c7c",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c8e",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c64",
+          "address": "0x40022034",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x7c64",
+          "address": "0x40022034",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x361c",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x7c7c",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x7c86",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 0,
+          "pc": "0x366a",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "R",
+      "sequence": "disabled_after_startup"
+    },
+    {
+      "record_address": "0xaaac",
+      "record_bytes": [
+        2,
+        11,
+        56,
+        2,
+        0,
+        1,
+        12
+      ],
+      "pin": "PC11",
+      "modes": [
+        2,
+        0,
+        1
+      ],
+      "state": {
+        "direction_output": true,
+        "input_enabled": false,
+        "pull_up": false,
+        "pull_down": false,
+        "open_drain": false,
+        "drive_strength_field": 0,
+        "output_latch_high": true,
+        "afio_function": 0
+      },
+      "register_writes": [
+        {
+          "mode": 2,
+          "pc": "0x367e",
+          "address": "0x400b4024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c7c",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c8e",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 2,
+          "pc": "0x36de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 2,
+          "pc": "0x7c64",
+          "address": "0x40022034",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x7c64",
+          "address": "0x40022034",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x361c",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x7c7c",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 0,
+          "pc": "0x7c86",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 0,
+          "pc": "0x366a",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x367e",
+          "address": "0x400b4024",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36ac",
+          "address": "0x400b4010",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x7c7c",
+          "address": "0x400b4008",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x7c8e",
+          "address": "0x400b400c",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36b4",
+          "address": "0x400b4004",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36d8",
+          "address": "0x400b4014",
+          "size": 4,
+          "value": "0x0"
+        },
+        {
+          "mode": 1,
+          "pc": "0x36de",
+          "address": "0x400b4000",
+          "size": 4,
+          "value": "0x800"
+        },
+        {
+          "mode": 1,
+          "pc": "0x7c64",
+          "address": "0x40022034",
+          "size": 4,
+          "value": "0x0"
+        }
+      ],
+      "side": "R",
+      "sequence": "run_after_disable"
+    }
+  ]
+}

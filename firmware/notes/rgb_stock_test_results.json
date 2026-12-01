@@ -1,0 +1,216 @@
+{
+  "method": "Native production C protocol/conversion versus official Thumb code in Unicorn; inert MMIO, no keyboard",
+  "instruction_budget_per_stock_call": 60000,
+  "seed": 6002026,
+  "sources": {
+    "L": {
+      "file": "alpha_MD600_Alpha_L_V1.02.06.payload.dat",
+      "sha256": "8bd1b6693ac239c824c81d1be314bbf94c954ed71cba6800a5066f0091521213"
+    },
+    "R": {
+      "file": "alpha_MD600_Alpha_R_V1.02.00.payload.dat",
+      "sha256": "949fb3f3a9d17555eb7ea22c81dbc438b196df77b6753dd090a15209d10e3717"
+    }
+  },
+  "checks": [
+    {
+      "side": "L",
+      "test": "all 128 channel words versus stock converter",
+      "cases": 29,
+      "passed": true
+    },
+    {
+      "side": "L",
+      "test": "every serial GPIO write versus stock bank function",
+      "cases": [
+        {
+          "countdown": 0,
+          "writes": 513,
+          "trace_sha256": "2b160bb1a25693d110fb311c40dfd1362977e6a6d68a149d07937ca6f96c7027"
+        },
+        {
+          "countdown": 1,
+          "writes": 587,
+          "trace_sha256": "53049d5113c3fb46de24c3745110ab250456a81e1ae1c1d86b0be119474e93a9"
+        },
+        {
+          "countdown": 5,
+          "writes": 587,
+          "trace_sha256": "9009e1e26a8b4b1a85f365589a7bee17acd15384a314b49308f0b06083621551"
+        },
+        {
+          "countdown": 9,
+          "writes": 587,
+          "trace_sha256": "b6a4dbba0ba9a816f60c5eb4ae075401e7837e319d86915af0de800ae4cc211a"
+        },
+        {
+          "countdown": 13,
+          "writes": 587,
+          "trace_sha256": "116efff0c47389000e32f323c0e50a94569404696ac72b7d543e2ed7b08e29c3"
+        },
+        {
+          "countdown": 254,
+          "writes": 513,
+          "trace_sha256": "46d2eba6da362654ff43c5e8771ebd1f8f3a7f6740b6441c8ae46efda06dd493"
+        },
+        {
+          "countdown": 255,
+          "writes": 513,
+          "trace_sha256": "4e3620e462788c2a0e4266c6b09e658da3dcc225eefb6108b6ac6815c9c73a96"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "side": "L",
+      "test": "command qualifier/clock writes",
+      "commands": [
+        0,
+        2,
+        18
+      ],
+      "passed": true
+    },
+    {
+      "side": "L",
+      "test": "stock timer initialization writes",
+      "writes": [
+        [
+          "0x40088030",
+          "0x10000000"
+        ],
+        [
+          "0x40034010",
+          "0x0"
+        ],
+        [
+          "0x40034040",
+          "0x7"
+        ],
+        [
+          "0x40034074",
+          "0x0"
+        ],
+        [
+          "0x40034050",
+          "0x1"
+        ],
+        [
+          "0x40034088",
+          "0x2"
+        ],
+        [
+          "0x40034084",
+          "0x0"
+        ],
+        [
+          "0x40034080",
+          "0x0"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "side": "R",
+      "test": "all 128 channel words versus stock converter",
+      "cases": 29,
+      "passed": true
+    },
+    {
+      "side": "R",
+      "test": "every serial GPIO write versus stock bank function",
+      "cases": [
+        {
+          "countdown": 0,
+          "writes": 513,
+          "trace_sha256": "763989dc324af8aa115c6d0136ff471c2ff6396b4e3bf82d08a407f835023320"
+        },
+        {
+          "countdown": 1,
+          "writes": 587,
+          "trace_sha256": "3096258f3ee270d646e3e99325bcb0786c78c740b6ac01828a3769ab883a7edb"
+        },
+        {
+          "countdown": 5,
+          "writes": 587,
+          "trace_sha256": "d17b398eda5d6775ec0287f5773cd51ff495db564caa44993ab65993b5c4ce47"
+        },
+        {
+          "countdown": 9,
+          "writes": 587,
+          "trace_sha256": "c23dec26852be7a190bab97482a1f4023355bd4b86658700cffb8db26a2e9b65"
+        },
+        {
+          "countdown": 13,
+          "writes": 587,
+          "trace_sha256": "d66b75a1be5332da355cb1307cba003be8c36cc87bad1f632defa1f85fcc42ea"
+        },
+        {
+          "countdown": 254,
+          "writes": 513,
+          "trace_sha256": "74848ddd6c85401e0ed91d2b5e2a570f017ff7f38b077fb0ce20006f24a41dbc"
+        },
+        {
+          "countdown": 255,
+          "writes": 513,
+          "trace_sha256": "e05d1765d165ff0b061d079e64b3361e6a54d47b931be9042f235c72d9c61f95"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "side": "R",
+      "test": "command qualifier/clock writes",
+      "commands": [
+        0,
+        2,
+        18
+      ],
+      "passed": true
+    },
+    {
+      "side": "R",
+      "test": "stock timer initialization writes",
+      "writes": [
+        [
+          "0x40088030",
+          "0x200"
+        ],
+        [
+          "0x4006f010",
+          "0x0"
+        ],
+        [
+          "0x4006f040",
+          "0x7"
+        ],
+        [
+          "0x4006f074",
+          "0x0"
+        ],
+        [
+          "0x4006f050",
+          "0x1"
+        ],
+        [
+          "0x4006f088",
+          "0x2"
+        ],
+        [
+          "0x4006f084",
+          "0x0"
+        ],
+        [
+          "0x4006f080",
+          "0x0"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "test": "split RGB immutable snapshots, ordered atomic commit, rate limit, heartbeat, malformed packets, disable, sequence wrap",
+      "passed": true
+    }
+  ],
+  "passed": true
+}
