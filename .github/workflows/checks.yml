@@ -1,0 +1,53 @@
+name: Source and package checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: firmware/tests/via_reader_check/package-lock.json
+      - name: Mock installer and recovery download tests
+        run: python3 macos/tests/run_tests.py
+      - name: Verify included firmware image manifests and Intel HEX
+        run: python3 firmware/verify_artifacts.py
+      - name: Native protocol, Bluetooth adapter, power policy and split-link tests
+        run: python3 firmware/tests/run_native_tests.py --sanitize
+      - name: Simulated EEPROM interruptions
+        run: python3 firmware/tests/run_eeprom_tests.py --sanitize
+      - name: Check overlay regeneration
+        run: |
+          python3 firmware/make_overlay.py
+          git diff --exit-code -- firmware/qmk_overlay
+      - name: Validate VIA definition
+        run: |
+          npm ci --prefix firmware/tests/via_reader_check --ignore-scripts
+          node firmware/tests/validate_via.js
+      - name: Assemble and verify macOS ZIP
+        run: python3 package_release.py
+      - name: Keep verification results
+        uses: actions/upload-artifact@v4
+        with:
+          name: alpha-check-results
+          path: |
+            macos/validation.json
+            firmware/artifact_validation.json
+            firmware/eeprom_validation.json
+            firmware/via_validation.json
+            dist/release-validation.json
+          if-no-files-found: error
