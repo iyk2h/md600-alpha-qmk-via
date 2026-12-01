@@ -1,0 +1,606 @@
+{
+  "manufacturer": "Mistel (unofficial research port)",
+  "maintainer": "yangbooom",
+  "url": "https://github.com/yangbooom/md600-alpha-qmk-via",
+  "build": {
+    "lto": true
+  },
+  "bootmagic": {
+    "matrix": [
+      3,
+      0
+    ]
+  },
+  "features": {
+    "bootmagic": true,
+    "extrakey": true,
+    "mousekey": false,
+    "nkro": false
+  },
+  "usb": {
+    "device_version": "0.2.0",
+    "vid": "0x4D41"
+  },
+  "layouts": {
+    "LAYOUT_electrical": {
+      "layout": [
+        {
+          "label": "6",
+          "matrix": [
+            0,
+            0
+          ],
+          "x": 0,
+          "y": 0
+        },
+        {
+          "label": "T",
+          "matrix": [
+            0,
+            1
+          ],
+          "x": 1,
+          "y": 0
+        },
+        {
+          "label": "A",
+          "matrix": [
+            0,
+            2
+          ],
+          "x": 2,
+          "y": 0
+        },
+        {
+          "label": "S",
+          "matrix": [
+            0,
+            3
+          ],
+          "x": 3,
+          "y": 0
+        },
+        {
+          "label": "X",
+          "matrix": [
+            0,
+            4
+          ],
+          "x": 4,
+          "y": 0
+        },
+        {
+          "label": "Z",
+          "matrix": [
+            0,
+            5
+          ],
+          "x": 5,
+          "y": 0
+        },
+        {
+          "label": "Left Space",
+          "matrix": [
+            0,
+            6
+          ],
+          "x": 6,
+          "y": 0
+        },
+        {
+          "label": "4",
+          "matrix": [
+            1,
+            0
+          ],
+          "x": 0,
+          "y": 1
+        },
+        {
+          "label": "5",
+          "matrix": [
+            1,
+            1
+          ],
+          "x": 1,
+          "y": 1
+        },
+        {
+          "label": "Tab",
+          "matrix": [
+            1,
+            2
+          ],
+          "x": 2,
+          "y": 1
+        },
+        {
+          "label": "Caps Lock",
+          "matrix": [
+            1,
+            3
+          ],
+          "x": 3,
+          "y": 1
+        },
+        {
+          "label": "V",
+          "matrix": [
+            1,
+            4
+          ],
+          "x": 4,
+          "y": 1
+        },
+        {
+          "label": "C",
+          "matrix": [
+            1,
+            5
+          ],
+          "x": 5,
+          "y": 1
+        },
+        {
+          "label": "Left GUI",
+          "matrix": [
+            1,
+            6
+          ],
+          "x": 6,
+          "y": 1
+        },
+        {
+          "label": "Left Alt",
+          "matrix": [
+            1,
+            7
+          ],
+          "x": 7,
+          "y": 1
+        },
+        {
+          "label": "2",
+          "matrix": [
+            2,
+            0
+          ],
+          "x": 0,
+          "y": 2
+        },
+        {
+          "label": "3",
+          "matrix": [
+            2,
+            1
+          ],
+          "x": 1,
+          "y": 2
+        },
+        {
+          "label": "W",
+          "matrix": [
+            2,
+            2
+          ],
+          "x": 2,
+          "y": 2
+        },
+        {
+          "label": "Q",
+          "matrix": [
+            2,
+            3
+          ],
+          "x": 3,
+          "y": 2
+        },
+        {
+          "label": "G",
+          "matrix": [
+            2,
+            4
+          ],
+          "x": 4,
+          "y": 2
+        },
+        {
+          "label": "B",
+          "matrix": [
+            2,
+            5
+          ],
+          "x": 5,
+          "y": 2
+        },
+        {
+          "label": "Fn",
+          "matrix": [
+            2,
+            6
+          ],
+          "x": 6,
+          "y": 2
+        },
+        {
+          "label": "Left Ctrl",
+          "matrix": [
+            2,
+            7
+          ],
+          "x": 7,
+          "y": 2
+        },
+        {
+          "label": "Esc",
+          "matrix": [
+            3,
+            0
+          ],
+          "x": 0,
+          "y": 3
+        },
+        {
+          "label": "1",
+          "matrix": [
+            3,
+            1
+          ],
+          "x": 1,
+          "y": 3
+        },
+        {
+          "label": "R",
+          "matrix": [
+            3,
+            2
+          ],
+          "x": 2,
+          "y": 3
+        },
+        {
+          "label": "E",
+          "matrix": [
+            3,
+            3
+          ],
+          "x": 3,
+          "y": 3
+        },
+        {
+          "label": "D",
+          "matrix": [
+            3,
+            4
+          ],
+          "x": 4,
+          "y": 3
+        },
+        {
+          "label": "F",
+          "matrix": [
+            3,
+            5
+          ],
+          "x": 5,
+          "y": 3
+        },
+        {
+          "label": "Left Shift",
+          "matrix": [
+            3,
+            6
+          ],
+          "x": 6,
+          "y": 3
+        },
+        {
+          "label": "8",
+          "matrix": [
+            4,
+            0
+          ],
+          "x": 0,
+          "y": 4
+        },
+        {
+          "label": "7",
+          "matrix": [
+            4,
+            1
+          ],
+          "x": 1,
+          "y": 4
+        },
+        {
+          "label": "K",
+          "matrix": [
+            4,
+            2
+          ],
+          "x": 2,
+          "y": 4
+        },
+        {
+          "label": "J",
+          "matrix": [
+            4,
+            3
+          ],
+          "x": 3,
+          "y": 4
+        },
+        {
+          "label": "0",
+          "matrix": [
+            5,
+            0
+          ],
+          "x": 0,
+          "y": 5
+        },
+        {
+          "label": "9",
+          "matrix": [
+            5,
+            1
+          ],
+          "x": 1,
+          "y": 5
+        },
+        {
+          "label": "Semicolon",
+          "matrix": [
+            5,
+            2
+          ],
+          "x": 2,
+          "y": 5
+        },
+        {
+          "label": "L",
+          "matrix": [
+            5,
+            3
+          ],
+          "x": 3,
+          "y": 5
+        },
+        {
+          "label": "Equal",
+          "matrix": [
+            6,
+            0
+          ],
+          "x": 0,
+          "y": 6
+        },
+        {
+          "label": "Minus",
+          "matrix": [
+            6,
+            1
+          ],
+          "x": 1,
+          "y": 6
+        },
+        {
+          "label": "Enter",
+          "matrix": [
+            6,
+            2
+          ],
+          "x": 2,
+          "y": 6
+        },
+        {
+          "label": "Quote",
+          "matrix": [
+            6,
+            3
+          ],
+          "x": 3,
+          "y": 6
+        },
+        {
+          "label": "Backslash",
+          "matrix": [
+            7,
+            0
+          ],
+          "x": 0,
+          "y": 7
+        },
+        {
+          "label": "Backspace",
+          "matrix": [
+            7,
+            1
+          ],
+          "x": 1,
+          "y": 7
+        },
+        {
+          "label": "Slash",
+          "matrix": [
+            7,
+            2
+          ],
+          "x": 2,
+          "y": 7
+        },
+        {
+          "label": "Right Shift",
+          "matrix": [
+            7,
+            3
+          ],
+          "x": 3,
+          "y": 7
+        },
+        {
+          "label": "Left bracket",
+          "matrix": [
+            8,
+            0
+          ],
+          "x": 0,
+          "y": 8
+        },
+        {
+          "label": "Right bracket",
+          "matrix": [
+            8,
+            1
+          ],
+          "x": 1,
+          "y": 8
+        },
+        {
+          "label": "Comma",
+          "matrix": [
+            8,
+            2
+          ],
+          "x": 2,
+          "y": 8
+        },
+        {
+          "label": "Period",
+          "matrix": [
+            8,
+            3
+          ],
+          "x": 3,
+          "y": 8
+        },
+        {
+          "label": "O",
+          "matrix": [
+            9,
+            0
+          ],
+          "x": 0,
+          "y": 9
+        },
+        {
+          "label": "P",
+          "matrix": [
+            9,
+            1
+          ],
+          "x": 1,
+          "y": 9
+        },
+        {
+          "label": "N",
+          "matrix": [
+            9,
+            2
+          ],
+          "x": 2,
+          "y": 9
+        },
+        {
+          "label": "M",
+          "matrix": [
+            9,
+            3
+          ],
+          "x": 3,
+          "y": 9
+        },
+        {
+          "label": "U",
+          "matrix": [
+            10,
+            0
+          ],
+          "x": 0,
+          "y": 10
+        },
+        {
+          "label": "I",
+          "matrix": [
+            10,
+            1
+          ],
+          "x": 1,
+          "y": 10
+        },
+        {
+          "label": "Space",
+          "matrix": [
+            10,
+            2
+          ],
+          "x": 2,
+          "y": 10
+        },
+        {
+          "label": "B",
+          "matrix": [
+            10,
+            3
+          ],
+          "x": 3,
+          "y": 10
+        },
+        {
+          "label": "Right Ctrl",
+          "matrix": [
+            10,
+            4
+          ],
+          "x": 4,
+          "y": 10
+        },
+        {
+          "label": "H",
+          "matrix": [
+            11,
+            0
+          ],
+          "x": 0,
+          "y": 11
+        },
+        {
+          "label": "Y",
+          "matrix": [
+            11,
+            1
+          ],
+          "x": 1,
+          "y": 11
+        },
+        {
+          "label": "Right GUI / Pn",
+          "matrix": [
+            11,
+            2
+          ],
+          "x": 2,
+          "y": 11
+        },
+        {
+          "label": "Right Alt",
+          "matrix": [
+            11,
+            3
+          ],
+          "x": 3,
+          "y": 11
+        },
+        {
+          "label": "Fn",
+          "matrix": [
+            11,
+            4
+          ],
+          "x": 4,
+          "y": 11
+        }
+      ]
+    }
+  }
+}
