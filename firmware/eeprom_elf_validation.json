@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "hardware_access": false,
+  "elf_sha256": "17e473f5f26da48d86561b4a5d6a2a977a088d6a7f57c72ddda88859b9c4e269",
+  "flash_operation_sram_address": "0x2000102c",
+  "flash_operation_bytes": 212,
+  "contained_in_initialized_data": true,
+  "external_function_calls": 0,
+  "literal_pool_within_ram_function": true,
+  "branches_within_ram_function": true,
+  "flash_image_end_exclusive": "0xc3e0",
+  "journal_start": "0xdc00",
+  "remaining_flash_before_journal_bytes": 6176,
+  "journal_ram_bytes": 2076,
+  "allocated_stack_bytes": 3072,
+  "bss_end": "0x20002724",
+  "heap_region_bytes": 6356,
+  "not_tested": [
+    "hardware execution of the FMC",
+    "runtime worst-case stack use"
+  ]
+}

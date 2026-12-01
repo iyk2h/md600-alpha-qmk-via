@@ -1,0 +1,31 @@
+{
+  "hardware_access": false,
+  "sanitizers": true,
+  "suites": [
+    {
+      "name": "protocol",
+      "passed": true,
+      "output": "PASS: CRC/frame recovery, initialization, retries/ACKs, status echo,\n      report deltas, controls, backpressure, sequence and clock wrap."
+    },
+    {
+      "name": "bluetooth_adapter",
+      "passed": true,
+      "output": "PASS: QMK adapter retains same-task tap edges, handles short/zero UART writes,\n      waits for resume ACK, reconciles reconnects, and releases on output changes."
+    },
+    {
+      "name": "power_policy",
+      "passed": true,
+      "output": "battery range/monotonicity/invalid input and idle threshold/held-key/wrap/wake passed"
+    },
+    {
+      "name": "link_left",
+      "passed": true,
+      "output": "split adapter checks: 561; failures: 0; UART init calls: 204\ncorrupt-length cases requiring one extra snapshot: 1"
+    },
+    {
+      "name": "link_right",
+      "passed": true,
+      "output": "split adapter checks: 12; failures: 0; UART init calls: 4\ncorrupt-length cases requiring one extra snapshot: 0"
+    }
+  ]
+}

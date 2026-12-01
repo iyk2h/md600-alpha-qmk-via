@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "validator": "@the-via/reader",
+  "validator_version": "1.14.3",
+  "hardware_access": false,
+  "schema_valid": true,
+  "conversion_valid": true,
+  "physical_keys": 64,
+  "unique_matrix_coordinates": 64,
+  "matrix_matches_stock_evidence": true,
+  "display_overlap": false,
+  "duplicate_physical_labels_preserved": [
+    "B",
+    "Space",
+    "Fn"
+  ],
+  "rgb_menu_protocol": {
+    "channel": 3,
+    "value_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "effects": [
+      "Off",
+      "Solid Color",
+      "Breathing",
+      "Cycle All",
+      "Cycle Left/Right"
+    ]
+  },
+  "usb_identifier": "4D41:A600",
+  "usb_identifier_status": "private prototype, not a registered VID claim",
+  "dependency_startup_warning_count": 220,
+  "dependency_warning_examples": [
+    "DEPRECATED: option unicode. \"minLength\"/\"maxLength\" account for unicode characters by default.",
+    "strict mode: \"items\" is 1-tuple, but minItems or maxItems/additionalItems are not specified or different at path \"#/properties/menus/items/anyOf/0/properties/content/items/anyOf/0/properties/content/items/anyOf/0/properties/content\""
+  ],
+  "not_tested": [
+    "real USB authorization",
+    "VIA hardware remap round trip",
+    "physical keycap dimensions"
+  ]
+}

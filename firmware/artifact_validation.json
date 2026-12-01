@@ -1,0 +1,23 @@
+{
+  "physical_hardware_test": false,
+  "images": {
+    "left": {
+      "passed": true,
+      "binary_sha256": "ac4cef2e54df627ab7e9e23976d90c4a619a171ea22f2f86564ed3357bc54658",
+      "hex_sha256": "b733dde06509761c25d5dcd8672be428cdea2f0a632cbdc9ed23dec3f9e9a203",
+      "hex_data_bytes": 34980,
+      "bin_bytes_including_gaps": 37344,
+      "no_data_below_application": true,
+      "no_data_above_64k": true
+    },
+    "right": {
+      "passed": true,
+      "binary_sha256": "eb3c7b593ae3e4cd9fce0245fd33c4c12cc9d120bb4053008d5f2a0023d6cab0",
+      "hex_sha256": "6330b17da8df0f346cc59748a06b298b4ca35fbb2eda325c2b08d3b728122ac5",
+      "hex_data_bytes": 24696,
+      "bin_bytes_including_gaps": 27056,
+      "no_data_below_application": true,
+      "no_data_above_64k": true
+    }
+  }
+}

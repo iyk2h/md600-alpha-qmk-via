@@ -1,0 +1,12 @@
+{
+  "hardware_access": false,
+  "scope": "portable journal with strict NOR simulator",
+  "sanitizers": true,
+  "passed": true,
+  "output": "3681 power-cut cases; corruption fallback, generation wrap, bounds, no-op wear and zero-reset passed",
+  "not_tested": [
+    "actual HT32 FMC operations",
+    "real power interruption",
+    "USB VIA hardware round trip"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "hardware_access": false,
+  "method": "DeviceDescriptor, ProductString and RawReport bytes from linked ELF load segments",
+  "halves": [
+    {
+      "side": "left",
+      "passed": true,
+      "checks": {
+        "vid_is_4d41": true,
+        "pid_matches_side": true,
+        "product_name_matches_side": true,
+        "raw_usage_page_ff60": true,
+        "raw_usage_id_61": true,
+        "raw_input_output_32_bytes": true
+      },
+      "elf_sha256": "17e473f5f26da48d86561b4a5d6a2a977a088d6a7f57c72ddda88859b9c4e269",
+      "device_descriptor_address": "0xb5a3",
+      "device_descriptor_hex": "1201000200000040414d00a6200001020301",
+      "vid": "4D41",
+      "pid": "A600",
+      "device_release_bcd": "0020",
+      "product_string": "MD600 Alpha RGB left experimental",
+      "raw_report_descriptor_hex": "0660ff0961a1010962150026ff009520750881020963150026ff00952075089102c0"
+    },
+    {
+      "side": "right",
+      "passed": true,
+      "checks": {
+        "vid_is_4d41": true,
+        "pid_matches_side": true,
+        "product_name_matches_side": true,
+        "raw_usage_page_ff60": true,
+        "raw_usage_id_61": true,
+        "raw_input_output_32_bytes": true
+      },
+      "elf_sha256": "91f6fff0ccc59ade5d22067c0512bbcb97decc5f0dbf176ec8998bc1ad9c2355",
+      "device_descriptor_address": "0x9399",
+      "device_descriptor_hex": "1201000200000040414d01a6200001020301",
+      "vid": "4D41",
+      "pid": "A601",
+      "device_release_bcd": "0020",
+      "product_string": "MD600 Alpha RGB right experimental",
+      "raw_report_descriptor_hex": "0660ff0961a1010962150026ff009520750881020963150026ff00952075089102c0"
+    }
+  ],
+  "not_tested": [
+    "USB enumeration on physical hardware"
+  ]
+}
