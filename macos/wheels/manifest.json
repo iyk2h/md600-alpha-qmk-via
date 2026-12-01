@@ -1,0 +1,130 @@
+{
+  "package": "hidapi",
+  "version": "0.15.0",
+  "metadata_url": "https://pypi.org/pypi/hidapi/0.15.0/json",
+  "files": [
+    {
+      "filename": "hidapi-0.15.0-cp310-cp310-macosx_10_9_x86_64.whl",
+      "sha256": "b0e1781f7fb8b4015e318d839d66fa79e98900d53900e31d04edb336e0103846",
+      "bytes": 70517,
+      "url": "https://files.pythonhosted.org/packages/bd/5a/46620fc194f3fa728dce1966ce977334b080fc33b8b525018ad0e0324b91/hidapi-0.15.0-cp310-cp310-macosx_10_9_x86_64.whl",
+      "python_abi": "cp310",
+      "platform_tag": "macosx_10_9_x86_64",
+      "architecture": "x86_64",
+      "minimum_macos_wheel_tag": "10.9"
+    },
+    {
+      "filename": "hidapi-0.15.0-cp310-cp310-macosx_11_0_arm64.whl",
+      "sha256": "1fa3e792987d4b7ed66d785491307e23d4f09d3636f8a23665a9694c43e92409",
+      "bytes": 70181,
+      "url": "https://files.pythonhosted.org/packages/2d/97/bcbcb89f9461c29d3b12dd32affd29e6312fd521154ee7f394496d0039a9/hidapi-0.15.0-cp310-cp310-macosx_11_0_arm64.whl",
+      "python_abi": "cp310",
+      "platform_tag": "macosx_11_0_arm64",
+      "architecture": "arm64",
+      "minimum_macos_wheel_tag": "11.0"
+    },
+    {
+      "filename": "hidapi-0.15.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "sha256": "53d018e6ac639a217c019c6dcd79a1d30c2401ac7a8147eedd11f2aa29307661",
+      "bytes": 70578,
+      "url": "https://files.pythonhosted.org/packages/3b/c5/3cfa157e7d1fd6af5ad52ea6ea031b1c8da141c61a2506ad5cb3420afa7f/hidapi-0.15.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "python_abi": "cp311",
+      "platform_tag": "macosx_10_9_x86_64",
+      "architecture": "x86_64",
+      "minimum_macos_wheel_tag": "10.9"
+    },
+    {
+      "filename": "hidapi-0.15.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "sha256": "a11ef4b5ab0a2f36e35f44af394bff41cb645b03ce36c5b2f2c00873f112661f",
+      "bytes": 70233,
+      "url": "https://files.pythonhosted.org/packages/a5/7e/a43efc66b3b0a68058e76ad0cb2267ce9b30d9006dce10824f3c8b314b08/hidapi-0.15.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "python_abi": "cp311",
+      "platform_tag": "macosx_11_0_arm64",
+      "architecture": "arm64",
+      "minimum_macos_wheel_tag": "11.0"
+    },
+    {
+      "filename": "hidapi-0.15.0-cp312-cp312-macosx_10_13_x86_64.whl",
+      "sha256": "0b7eb950214191c936b5bdabaeaf1cab99c0dfc3ae3edc220e3c6d4547296053",
+      "bytes": 70157,
+      "url": "https://files.pythonhosted.org/packages/b3/fd/9076aba0736f339b71bda5ee26cb678c02420bf96c7ea5bd9ebcbaf0aa3c/hidapi-0.15.0-cp312-cp312-macosx_10_13_x86_64.whl",
+      "python_abi": "cp312",
+      "platform_tag": "macosx_10_13_x86_64",
+      "architecture": "x86_64",
+      "minimum_macos_wheel_tag": "10.13"
+    },
+    {
+      "filename": "hidapi-0.15.0-cp312-cp312-macosx_11_0_arm64.whl",
+      "sha256": "27933e7f3da7007e5e8d0b25bcf48a79a74e802555e496bba2c7d87f8a77cd61",
+      "bytes": 69597,
+      "url": "https://files.pythonhosted.org/packages/4e/9c/9335957cb7e1ca1be997e97afe850f62a9ff0708015048b3871b553eed5c/hidapi-0.15.0-cp312-cp312-macosx_11_0_arm64.whl",
+      "python_abi": "cp312",
+      "platform_tag": "macosx_11_0_arm64",
+      "architecture": "arm64",
+      "minimum_macos_wheel_tag": "11.0"
+    },
+    {
+      "filename": "hidapi-0.15.0-cp313-cp313-macosx_10_13_x86_64.whl",
+      "sha256": "f336dd2dc308928d54a6fdce137814a941a3633ad6722919d7a3142dd99005c2",
+      "bytes": 69045,
+      "url": "https://files.pythonhosted.org/packages/d1/19/bda2dce4af8b8028e6d611d5caf60e223a4d32a638d1155eefdc6d8f2462/hidapi-0.15.0-cp313-cp313-macosx_10_13_x86_64.whl",
+      "python_abi": "cp313",
+      "platform_tag": "macosx_10_13_x86_64",
+      "architecture": "x86_64",
+      "minimum_macos_wheel_tag": "10.13"
+    },
+    {
+      "filename": "hidapi-0.15.0-cp313-cp313-macosx_11_0_arm64.whl",
+      "sha256": "8017f2213810c3e57d9ab64c2328c593a1129b25804240108a6451fe35cde193",
+      "bytes": 68755,
+      "url": "https://files.pythonhosted.org/packages/1b/18/9b7d6b6a7561654b9b0d7b22fba9c5c971b36f5fc541b04e02d71928349d/hidapi-0.15.0-cp313-cp313-macosx_11_0_arm64.whl",
+      "python_abi": "cp313",
+      "platform_tag": "macosx_11_0_arm64",
+      "architecture": "arm64",
+      "minimum_macos_wheel_tag": "11.0"
+    },
+    {
+      "filename": "hidapi-0.15.0-cp314-cp314-macosx_10_15_x86_64.whl",
+      "sha256": "0a6bb079bcd5152dd8968893aecdcbde3954b849896078f54df2254c0d1f301e",
+      "bytes": 69532,
+      "url": "https://files.pythonhosted.org/packages/0a/65/e9c70deb396f5baea92cd2ea7803914a55d455c3982367bae4390483e6cc/hidapi-0.15.0-cp314-cp314-macosx_10_15_x86_64.whl",
+      "python_abi": "cp314",
+      "platform_tag": "macosx_10_15_x86_64",
+      "architecture": "x86_64",
+      "minimum_macos_wheel_tag": "10.15"
+    },
+    {
+      "filename": "hidapi-0.15.0-cp314-cp314-macosx_11_0_arm64.whl",
+      "sha256": "d80c745d285dfc9889e856226daa8eee6f9e83025ef2cb97e5fe0b1396f7818a",
+      "bytes": 69350,
+      "url": "https://files.pythonhosted.org/packages/05/eb/d006a7e28ec63b5db76340e4aca6ff077ad336f8fbe64ac804b968927011/hidapi-0.15.0-cp314-cp314-macosx_11_0_arm64.whl",
+      "python_abi": "cp314",
+      "platform_tag": "macosx_11_0_arm64",
+      "architecture": "arm64",
+      "minimum_macos_wheel_tag": "11.0"
+    },
+    {
+      "filename": "hidapi-0.15.0-cp39-cp39-macosx_10_9_x86_64.whl",
+      "sha256": "3d220314975b99a083f4ee21abfd796a9ceeb99cbf3487a41c5eb80269102a4a",
+      "bytes": 71079,
+      "url": "https://files.pythonhosted.org/packages/f2/c0/dc8d3fa85a5a4feb6ed8d79da9f5fefdd3b1607ce9220e1b54faa95927e5/hidapi-0.15.0-cp39-cp39-macosx_10_9_x86_64.whl",
+      "python_abi": "cp39",
+      "platform_tag": "macosx_10_9_x86_64",
+      "architecture": "x86_64",
+      "minimum_macos_wheel_tag": "10.9"
+    },
+    {
+      "filename": "hidapi-0.15.0-cp39-cp39-macosx_11_0_arm64.whl",
+      "sha256": "bc61ab7f45dddbb2df2fca93565c575c0b035337d1e13ce2868c092ff24e9c47",
+      "bytes": 70800,
+      "url": "https://files.pythonhosted.org/packages/ff/c0/73d0b576332467e1ff84c51bef3eb21f07125835a7a580f4047919a67d1d/hidapi-0.15.0-cp39-cp39-macosx_11_0_arm64.whl",
+      "python_abi": "cp39",
+      "platform_tag": "macosx_11_0_arm64",
+      "architecture": "arm64",
+      "minimum_macos_wheel_tag": "11.0"
+    }
+  ],
+  "recommended_python": "CPython 3.14 standard build, python.org universal2 installer (not free-threaded)",
+  "python_prerequisite_bundled": false,
+  "runtime_tested_on_macos": false
+}
