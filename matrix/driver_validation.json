@@ -1,0 +1,234 @@
+{
+  "method": "Cortex-M0+ compilation and Unicorn execution of production alpha_matrix.c with a register-declaration-only HAL shim",
+  "source_sha256": "8948ea727ffba14e57ae918918ac10a7380b7544451b098062b02f8b6a693c33",
+  "results": [
+    {
+      "side": "left",
+      "pins": [
+        {
+          "pin": "PA1",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA2",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA3",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA4",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA5",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA6",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA7",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA8",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PB14",
+          "actual_af": 1,
+          "role": "keys",
+          "observed_af": 1
+        },
+        {
+          "pin": "PB7",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0
+        },
+        {
+          "pin": "PB2",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0
+        },
+        {
+          "pin": "PD2",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0
+        },
+        {
+          "pin": "PD1",
+          "actual_af": 0,
+          "role": "auxiliary/config",
+          "observed_af": 0
+        }
+      ],
+      "unrelated_GPIO_and_AF_fields_preserved": true,
+      "scan_input_pattern": [
+        129,
+        66,
+        36,
+        24,
+        85
+      ],
+      "raw_pressed_rows": [
+        129,
+        66,
+        36,
+        24,
+        0,
+        0,
+        0,
+        0
+      ],
+      "aux_pressed": 85,
+      "scan_sequence_matches_original": true
+    },
+    {
+      "side": "right",
+      "pins": [
+        {
+          "pin": "PA0",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA1",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA2",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA3",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA4",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA5",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA6",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA7",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0
+        },
+        {
+          "pin": "PB10",
+          "actual_af": 1,
+          "role": "keys",
+          "observed_af": 1
+        },
+        {
+          "pin": "PB11",
+          "actual_af": 1,
+          "role": "keys",
+          "observed_af": 1
+        },
+        {
+          "pin": "PD0",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA10",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA11",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0
+        },
+        {
+          "pin": "PA8",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0
+        },
+        {
+          "pin": "PD1",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0
+        },
+        {
+          "pin": "PD2",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0
+        }
+      ],
+      "unrelated_GPIO_and_AF_fields_preserved": true,
+      "scan_input_pattern": [
+        129,
+        66,
+        36,
+        24,
+        85,
+        170,
+        126,
+        231
+      ],
+      "raw_pressed_rows": [
+        129,
+        66,
+        36,
+        24,
+        85,
+        170,
+        126,
+        231
+      ],
+      "aux_pressed": 0,
+      "scan_sequence_matches_original": true
+    }
+  ],
+  "limits": "Synthetic MMIO and GPIO input; no real board execution or electrical timing validation. This test binary has no startup vectors and is not a firmware image."
+}

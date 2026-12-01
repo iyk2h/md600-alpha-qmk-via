@@ -1,0 +1,157 @@
+{
+  "method": "Unicorn ARM Thumb/MCLASS execution of original firmware scan functions",
+  "limits": "Synthetic GPIO inputs and register semantics; no real board execution, diode test, or electrical timing validation",
+  "cases": [
+    {
+      "side": "left",
+      "injected_pressed_rows": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "result_stock_stable_bytes": [
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "passes": 8,
+      "sampled_rows_per_pass": 5,
+      "gpio_sequence": "input -> selected high -> DINR sample -> selected low -> output-low discharge",
+      "other_GPIOA_direction_bits_preserved": true,
+      "debounce_transition_on_eighth_pass": true
+    },
+    {
+      "side": "left",
+      "injected_pressed_rows": [
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "result_stock_stable_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passes": 8,
+      "sampled_rows_per_pass": 5,
+      "gpio_sequence": "input -> selected high -> DINR sample -> selected low -> output-low discharge",
+      "other_GPIOA_direction_bits_preserved": true,
+      "debounce_transition_on_eighth_pass": true
+    },
+    {
+      "side": "left",
+      "injected_pressed_rows": [
+        129,
+        66,
+        36,
+        24,
+        85
+      ],
+      "result_stock_stable_bytes": [
+        126,
+        189,
+        219,
+        231,
+        170
+      ],
+      "passes": 8,
+      "sampled_rows_per_pass": 5,
+      "gpio_sequence": "input -> selected high -> DINR sample -> selected low -> output-low discharge",
+      "other_GPIOA_direction_bits_preserved": true,
+      "debounce_transition_on_eighth_pass": true
+    },
+    {
+      "side": "right",
+      "injected_pressed_rows": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "result_stock_stable_bytes": [
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "passes": 8,
+      "sampled_rows_per_pass": 8,
+      "gpio_sequence": "input -> selected high -> DINR sample -> selected low -> output-low discharge",
+      "other_GPIOA_direction_bits_preserved": true,
+      "debounce_transition_on_eighth_pass": true
+    },
+    {
+      "side": "right",
+      "injected_pressed_rows": [
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "result_stock_stable_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passes": 8,
+      "sampled_rows_per_pass": 8,
+      "gpio_sequence": "input -> selected high -> DINR sample -> selected low -> output-low discharge",
+      "other_GPIOA_direction_bits_preserved": true,
+      "debounce_transition_on_eighth_pass": true
+    },
+    {
+      "side": "right",
+      "injected_pressed_rows": [
+        129,
+        66,
+        36,
+        24,
+        85,
+        170,
+        126,
+        231
+      ],
+      "result_stock_stable_bytes": [
+        126,
+        189,
+        219,
+        231,
+        170,
+        85,
+        129,
+        24
+      ],
+      "passes": 8,
+      "sampled_rows_per_pass": 8,
+      "gpio_sequence": "input -> selected high -> DINR sample -> selected low -> output-low discharge",
+      "other_GPIOA_direction_bits_preserved": true,
+      "debounce_transition_on_eighth_pass": true
+    }
+  ],
+  "source_hashes_verified_by_extractor": true
+}

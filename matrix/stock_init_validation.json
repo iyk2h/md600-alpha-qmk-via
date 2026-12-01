@@ -1,0 +1,850 @@
+{
+  "method": "Original ARM matrix initializer in Unicorn with synthetic MMIO",
+  "limits": "Actual AFIO writes are checked; no physical chip or circuit was executed",
+  "results": [
+    {
+      "side": "left",
+      "init_function": 42632,
+      "pins": [
+        {
+          "pin": "PA1",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA2",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA3",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA4",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA5",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA6",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA7",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA8",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PB14",
+          "actual_af": 1,
+          "role": "keys",
+          "observed_af": 1,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PB7",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PB2",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PD2",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PD1",
+          "actual_af": 0,
+          "role": "auxiliary/config",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        }
+      ],
+      "unrelated_AF_nibbles_preserved": true,
+      "mmio_writes": [
+        {
+          "address": 1074462720,
+          "value": 0
+        },
+        {
+          "address": 1074462720,
+          "value": 0
+        },
+        {
+          "address": 1074462728,
+          "value": 0
+        },
+        {
+          "address": 1074462732,
+          "value": 0
+        },
+        {
+          "address": 1074462724,
+          "value": 510
+        },
+        {
+          "address": 1073881120,
+          "value": 2863311370
+        },
+        {
+          "address": 1073881120,
+          "value": 2863308810
+        },
+        {
+          "address": 1073881120,
+          "value": 2863267850
+        },
+        {
+          "address": 1073881120,
+          "value": 2862612490
+        },
+        {
+          "address": 1073881120,
+          "value": 2852126730
+        },
+        {
+          "address": 1073881120,
+          "value": 2684354570
+        },
+        {
+          "address": 1073881120,
+          "value": 10
+        },
+        {
+          "address": 1073881124,
+          "value": 2863311520
+        },
+        {
+          "address": 1074470952,
+          "value": 16384
+        },
+        {
+          "address": 1074470928,
+          "value": 0
+        },
+        {
+          "address": 1074470920,
+          "value": 0
+        },
+        {
+          "address": 1074470924,
+          "value": 0
+        },
+        {
+          "address": 1074470916,
+          "value": 0
+        },
+        {
+          "address": 1074470932,
+          "value": 0
+        },
+        {
+          "address": 1074470912,
+          "value": 16384
+        },
+        {
+          "address": 1073881132,
+          "value": 2712316586
+        },
+        {
+          "address": 1074470952,
+          "value": 128
+        },
+        {
+          "address": 1074470928,
+          "value": 0
+        },
+        {
+          "address": 1074470920,
+          "value": 0
+        },
+        {
+          "address": 1074470924,
+          "value": 0
+        },
+        {
+          "address": 1074470916,
+          "value": 0
+        },
+        {
+          "address": 1074470932,
+          "value": 0
+        },
+        {
+          "address": 1074470912,
+          "value": 16512
+        },
+        {
+          "address": 1073881128,
+          "value": 178956970
+        },
+        {
+          "address": 1074470952,
+          "value": 4
+        },
+        {
+          "address": 1074470928,
+          "value": 0
+        },
+        {
+          "address": 1074470920,
+          "value": 0
+        },
+        {
+          "address": 1074470924,
+          "value": 0
+        },
+        {
+          "address": 1074470916,
+          "value": 0
+        },
+        {
+          "address": 1074470932,
+          "value": 0
+        },
+        {
+          "address": 1074470912,
+          "value": 16516
+        },
+        {
+          "address": 1073881128,
+          "value": 178954410
+        },
+        {
+          "address": 1074487336,
+          "value": 4
+        },
+        {
+          "address": 1074487312,
+          "value": 0
+        },
+        {
+          "address": 1074487304,
+          "value": 0
+        },
+        {
+          "address": 1074487308,
+          "value": 0
+        },
+        {
+          "address": 1074487300,
+          "value": 0
+        },
+        {
+          "address": 1074487316,
+          "value": 0
+        },
+        {
+          "address": 1074487296,
+          "value": 4
+        },
+        {
+          "address": 1073881144,
+          "value": 2863308970
+        },
+        {
+          "address": 1074487336,
+          "value": 2
+        },
+        {
+          "address": 1074487312,
+          "value": 0
+        },
+        {
+          "address": 1074487304,
+          "value": 0
+        },
+        {
+          "address": 1074487308,
+          "value": 0
+        },
+        {
+          "address": 1074487300,
+          "value": 0
+        },
+        {
+          "address": 1074487316,
+          "value": 0
+        },
+        {
+          "address": 1074487296,
+          "value": 6
+        },
+        {
+          "address": 1073881144,
+          "value": 2863308810
+        },
+        {
+          "address": 1074462760,
+          "value": 510
+        },
+        {
+          "address": 1074462720,
+          "value": 510
+        }
+      ]
+    },
+    {
+      "side": "right",
+      "init_function": 34560,
+      "pins": [
+        {
+          "pin": "PA0",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA1",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA2",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA3",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA4",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA5",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA6",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA7",
+          "actual_af": 0,
+          "role": "sense",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": true,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PB10",
+          "actual_af": 1,
+          "role": "keys",
+          "observed_af": 1,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PB11",
+          "actual_af": 1,
+          "role": "keys",
+          "observed_af": 1,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PD0",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA10",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA11",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PA8",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PD1",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        },
+        {
+          "pin": "PD2",
+          "actual_af": 0,
+          "role": "keys",
+          "observed_af": 0,
+          "output_low": true,
+          "input_enabled": false,
+          "pull_up": false,
+          "pull_down": false
+        }
+      ],
+      "unrelated_AF_nibbles_preserved": true,
+      "mmio_writes": [
+        {
+          "address": 1074462720,
+          "value": 0
+        },
+        {
+          "address": 1074462720,
+          "value": 0
+        },
+        {
+          "address": 1074462728,
+          "value": 0
+        },
+        {
+          "address": 1074462732,
+          "value": 0
+        },
+        {
+          "address": 1074462724,
+          "value": 255
+        },
+        {
+          "address": 1073881120,
+          "value": 2863311520
+        },
+        {
+          "address": 1073881120,
+          "value": 2863311360
+        },
+        {
+          "address": 1073881120,
+          "value": 2863308800
+        },
+        {
+          "address": 1073881120,
+          "value": 2863267840
+        },
+        {
+          "address": 1073881120,
+          "value": 2862612480
+        },
+        {
+          "address": 1073881120,
+          "value": 2852126720
+        },
+        {
+          "address": 1073881120,
+          "value": 2684354560
+        },
+        {
+          "address": 1073881120,
+          "value": 0
+        },
+        {
+          "address": 1074470952,
+          "value": 1024
+        },
+        {
+          "address": 1074470928,
+          "value": 0
+        },
+        {
+          "address": 1074470920,
+          "value": 0
+        },
+        {
+          "address": 1074470924,
+          "value": 0
+        },
+        {
+          "address": 1074470916,
+          "value": 0
+        },
+        {
+          "address": 1074470932,
+          "value": 0
+        },
+        {
+          "address": 1074470912,
+          "value": 1024
+        },
+        {
+          "address": 1073881132,
+          "value": 2863309226
+        },
+        {
+          "address": 1074470952,
+          "value": 2048
+        },
+        {
+          "address": 1074470928,
+          "value": 0
+        },
+        {
+          "address": 1074470920,
+          "value": 0
+        },
+        {
+          "address": 1074470924,
+          "value": 0
+        },
+        {
+          "address": 1074470916,
+          "value": 0
+        },
+        {
+          "address": 1074470932,
+          "value": 0
+        },
+        {
+          "address": 1074470912,
+          "value": 3072
+        },
+        {
+          "address": 1073881132,
+          "value": 2863272362
+        },
+        {
+          "address": 1074487336,
+          "value": 1
+        },
+        {
+          "address": 1074487312,
+          "value": 0
+        },
+        {
+          "address": 1074487304,
+          "value": 0
+        },
+        {
+          "address": 1074487308,
+          "value": 0
+        },
+        {
+          "address": 1074487300,
+          "value": 0
+        },
+        {
+          "address": 1074487316,
+          "value": 0
+        },
+        {
+          "address": 1074487296,
+          "value": 1
+        },
+        {
+          "address": 1073881144,
+          "value": 2863311520
+        },
+        {
+          "address": 1074462760,
+          "value": 1024
+        },
+        {
+          "address": 1074462736,
+          "value": 0
+        },
+        {
+          "address": 1074462728,
+          "value": 0
+        },
+        {
+          "address": 1074462732,
+          "value": 0
+        },
+        {
+          "address": 1074462724,
+          "value": 255
+        },
+        {
+          "address": 1074462740,
+          "value": 0
+        },
+        {
+          "address": 1074462720,
+          "value": 1024
+        },
+        {
+          "address": 1073881124,
+          "value": 2863308970
+        },
+        {
+          "address": 1074462760,
+          "value": 2048
+        },
+        {
+          "address": 1074462736,
+          "value": 0
+        },
+        {
+          "address": 1074462728,
+          "value": 0
+        },
+        {
+          "address": 1074462732,
+          "value": 0
+        },
+        {
+          "address": 1074462724,
+          "value": 255
+        },
+        {
+          "address": 1074462740,
+          "value": 0
+        },
+        {
+          "address": 1074462720,
+          "value": 3072
+        },
+        {
+          "address": 1073881124,
+          "value": 2863268010
+        },
+        {
+          "address": 1074462760,
+          "value": 256
+        },
+        {
+          "address": 1074462736,
+          "value": 0
+        },
+        {
+          "address": 1074462728,
+          "value": 0
+        },
+        {
+          "address": 1074462732,
+          "value": 0
+        },
+        {
+          "address": 1074462724,
+          "value": 255
+        },
+        {
+          "address": 1074462740,
+          "value": 0
+        },
+        {
+          "address": 1074462720,
+          "value": 3328
+        },
+        {
+          "address": 1073881124,
+          "value": 2863268000
+        },
+        {
+          "address": 1074487336,
+          "value": 2
+        },
+        {
+          "address": 1074487312,
+          "value": 0
+        },
+        {
+          "address": 1074487304,
+          "value": 0
+        },
+        {
+          "address": 1074487308,
+          "value": 0
+        },
+        {
+          "address": 1074487300,
+          "value": 0
+        },
+        {
+          "address": 1074487316,
+          "value": 0
+        },
+        {
+          "address": 1074487296,
+          "value": 3
+        },
+        {
+          "address": 1073881144,
+          "value": 2863311360
+        },
+        {
+          "address": 1074487336,
+          "value": 4
+        },
+        {
+          "address": 1074487312,
+          "value": 0
+        },
+        {
+          "address": 1074487304,
+          "value": 0
+        },
+        {
+          "address": 1074487308,
+          "value": 0
+        },
+        {
+          "address": 1074487300,
+          "value": 0
+        },
+        {
+          "address": 1074487316,
+          "value": 0
+        },
+        {
+          "address": 1074487296,
+          "value": 7
+        },
+        {
+          "address": 1073881144,
+          "value": 2863308800
+        },
+        {
+          "address": 1074462760,
+          "value": 255
+        },
+        {
+          "address": 1074462720,
+          "value": 3583
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "name": "official firmware identity and table extraction",
+      "result": "pass",
+      "details": "Both SHA-256 hashes, both pin representations,64 identified physical key mappings, and3 right-side vendor-code differences checked."
+    },
+    {
+      "name": "original ARM matrix scan execution",
+      "result": "pass",
+      "details": "6 synthetic-GPIO cases,8 passes each; row order, sense shift, scan phase order, unrelated GPIOA direction bits,8-sample debounce checked. See stock_scan_validation.json."
+    },
+    {
+      "name": "original ARM matrix initialization execution",
+      "result": "pass",
+      "details": "Both stock full matrix initializers;29 actual AF nibbles, output-low state, input enable, disabled pulls, and untouched AF nibbles checked. See stock_init_validation.json."
+    },
+    {
+      "name": "production C driver ARM execution",
+      "result": "pass",
+      "details": "Arm GNU14.3 Cortex-M0+ build with -Wall -Wextra -Werror, followed by Unicorn execution of both init and scan paths. Actual AF values and unrelated GPIO/AF/2-bit-DRVR fields checked with nonzero sentinels. Raw bitmaps and signal sequence checked for both halves. See driver_validation.json."
+    }
+  ],
+  "limits": [
+    "No keyboard was flashed or electrically measured.",
+    "The mapped MMIO/GPIO inputs are synthetic, not a complete MCU or real circuit.",
+    "The register-declaration HAL shim is only for standalone compile/emulation. Parent integration owns the full QMK build.",
+    "Shared PA matrix/RGB pins require coordinated ownership."
+  ],
+  "correction": "An earlier version wrongly treated stock symbolic GPIO function1 as literalAF1. This is corrected to AF0 except the identified special pins. Stock 2-bit DRVR fields are also handled directly. Earlier module-validation/source hashes are superseded.",
+  "source_hashes": {
+    "firmware/common/alpha_matrix.c": "8948ea727ffba14e57ae918918ac10a7380b7544451b098062b02f8b6a693c33",
+    "firmware/common/alpha_matrix.h": "1758e802db4cc36f6b5dd45e5188ed6245ba302ac87f953d314a8e6296c60e13",
+    "matrix/extract_matrix.py": "01d4ca0bb258941ec6bf726b9049c6eac58f50903237d0f847663d9baf1db875",
+    "matrix/check_stock_scan.py": "36a9075cc67d5d26917cbeb9546ff3c27b9107fd7c3bbbe1ab9ed36f7bfe5d81",
+    "matrix/check_stock_init.py": "072d945b995fb0830578f08bc05880363224cb089b44c46e41d780c428ca5637",
+    "matrix/check_driver.py": "d3a31c0fcdcd61aaa9dca103fb3cb54621c490b5304c65cfcf53748427746e38"
+  }
+}
