@@ -67,6 +67,8 @@ class SimulatedIAP:
                 self.reply(command, sub, b"\0")
             elif 0x20 <= sub <= 0x27:
                 offset = 0x3000 + (sub - 0x20) * 60
+                if self.fault == "short_version_probe":
+                    raise client.HIDWriteError("Short HID write; update stopped.")
                 if self.fault == "version_unsupported":
                     self.reply(command, sub, status=0xAAFF)
                 else:
@@ -197,6 +199,32 @@ class InstallerTests(unittest.TestCase):
              patch.object(client,"devices",return_value=[stock]), patch.object(client.time,"sleep"):
             with self.assertRaisesRegex(client.InstallerError,"No firmware was erased"):
                 client.enter_iap(stock)
+
+    def test_reset_disconnect_never_selects_another_half_of_the_same_side(self):
+        transport = SimulatedIAP(fault="reset_disconnect")
+        transport.close = lambda: None
+        stock = {"side":"left","kind":"stock","serial_number":""}
+        other = {"side":"left","kind":"iap","serial_number":""}
+        with patch.object(client,"HIDTransport",return_value=transport), \
+             patch.object(client,"devices",return_value=[stock, other]), patch.object(client.time,"sleep"):
+            with self.assertRaisesRegex(client.InstallerError,"only interface"):
+                client.enter_iap(stock)
+        with patch.object(client,"devices",return_value=[other, {"side":"left","kind":"stock"}]), patch.object(client.time,"sleep"):
+            with self.assertRaisesRegex(client.InstallerError,"only interface"):
+                client.wait_application("left","stock")
+
+    def test_application_start_checks_the_serial(self):
+        started = {"side":"left","kind":"stock","serial_number":"B"}
+        with patch.object(client,"devices",return_value=[started]), patch.object(client.time,"sleep"):
+            with self.assertRaisesRegex(client.InstallerError,"serial changed"):
+                client.wait_started_application("left", {"serial_number":"A"})
+
+    def test_short_write_on_version_probe_stops_before_erase(self):
+        transport = SimulatedIAP(fault="short_version_probe")
+        with self.assertRaises(client.HIDWriteError):
+            client.program_application(client.IAP(transport), "left", make_image(), make_version())
+        self.assertFalse([x for x in transport.operations if x[0] == 0x1D and x[1] == 0])
+        self.assertEqual(transport.resets, [])
 
     def test_application_start_is_confirmed_by_enumeration(self):
         app = {"side":"left","kind":"stock"}
