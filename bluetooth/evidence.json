@@ -1,0 +1,101 @@
+{
+  "scope": "Static constants verified against exact official payload hashes; no hardware verification.",
+  "inputs": {
+    "alpha_513_V1.02.02.payload.dat": {
+      "bytes": 132888,
+      "sha256": "966c6573c0d3af4a3f117288f829c5b340f1d8f840869744e078057762a11202"
+    },
+    "alpha_MD600_Alpha_L_V1.02.06.payload.dat": {
+      "bytes": 48712,
+      "sha256": "8bd1b6693ac239c824c81d1be314bbf94c954ed71cba6800a5066f0091521213"
+    },
+    "alpha_MD600_Alpha_R_V1.02.00.payload.dat": {
+      "bytes": 35980,
+      "sha256": "949fb3f3a9d17555eb7ea22c81dbc438b196df77b6753dd090a15209d10e3717"
+    }
+  },
+  "softdevice": {
+    "info_file_offset": "0x2000",
+    "magic": "0x51b1e5db",
+    "variant": 113,
+    "version_raw": 7003000,
+    "version": "7.3.0",
+    "firmware_id": "0x125",
+    "size_field": "0x1c000",
+    "inferred_payload_load_address": "0x1000",
+    "app_vector_real_address": "0x1c000",
+    "app_sp": "0x20005fe0",
+    "app_reset": "0x1c115",
+    "exact_soc": "unconfirmed nRF52 part; S113 variant is not a chip ID"
+  },
+  "uart": {
+    "nordic_config_address": "0x21366",
+    "nordic_config_hex": "ff7f000314120000",
+    "nordic_baud_register": "0x8000000",
+    "nominal_baud_inference": 500000,
+    "nordic_tx": "P0.20",
+    "nordic_rx": "P0.18",
+    "config_register": 0,
+    "main_bt_config_address": "0xdf00",
+    "main_bt_config_hex": "1000b0012f400101",
+    "main_bt_peripheral_base": "0x40040000",
+    "main_bt_tx": "PB15",
+    "main_bt_rx": "PC0",
+    "main_split_config_address": "0xdef8",
+    "main_split_config_hex": "1000b00120210000",
+    "right_matching_split_address": "0xa8d8"
+  },
+  "bridge_config": {
+    "left_address": "0xde8c",
+    "hex": "00001000b80b28005046a0007fffffff4d495354454c00000000000000000000"
+  },
+  "consumer_map": {
+    "0xec": "0x183",
+    "0xed": "0x18a",
+    "0xee": "0x192",
+    "0xef": "0x194",
+    "0xf0": "0xcd",
+    "0xf1": "0xb7",
+    "0xf2": "0xb6",
+    "0xf3": "0xb5",
+    "0xf4": "0xe2",
+    "0xf5": "0xea",
+    "0xf6": "0xe9",
+    "0xf7": "0x221",
+    "0xf8": "0x223",
+    "0xf9": "0x224",
+    "0xfa": "0x225",
+    "0xfb": "0x226",
+    "0xfc": "0x227",
+    "0xfd": "0x22a",
+    "0xfe": "0x1ca",
+    "0x1b0": "0x6f",
+    "0x1b1": "0x70",
+    "0x1b2": "0x72",
+    "0x1b3": "0x75",
+    "0x1b4": "0x29f",
+    "0x1b5": "0x2a2"
+  },
+  "crc_nibble_table": [
+    "0x0",
+    "0x1021",
+    "0x2042",
+    "0x3063",
+    "0x4084",
+    "0x50a5",
+    "0x60c6",
+    "0x70e7",
+    "0x8108",
+    "0x9129",
+    "0xa14a",
+    "0xb16b",
+    "0xc18c",
+    "0xd1ad",
+    "0xe1ce",
+    "0xf1ef"
+  ],
+  "golden_frames_from_python_binascii": {
+    "initial_config": "6b3e94c124a87c31010000001000b80b28005046a0007fffffff4d495354454c00000000000000000000",
+    "two_events": "0876f78908a87c3502020480e180"
+  }
+}
