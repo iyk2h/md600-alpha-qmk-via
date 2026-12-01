@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Installation and recovery guide
+    url: https://github.com/yangbooom/md600-alpha-qmk-via/blob/main/macos/docs/MACOS_GUIDE_KO.md
+    about: Read the model requirements, installer steps, certificate fix, and recovery limits.

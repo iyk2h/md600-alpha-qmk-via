@@ -1,0 +1,59 @@
+name: Hardware report
+description: Record the tests you performed on an actual MD600 Alpha RGB.
+title: "[Hardware] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report only observations from your device. Leave untested items as "Not tested". Do not disconnect a keyboard during a write to create a recovery test. Remove serial numbers, Bluetooth addresses, pairing data, and personal paths from logs.
+  - type: input
+    id: model
+    attributes:
+      label: Model and PCB revision
+      description: Include the exact RGB variant. A PCB revision is optional if unknown.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Package version and firmware hashes
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system, CPU architecture, and Python version
+    validations:
+      required: true
+  - type: textarea
+    id: installation
+    attributes:
+      label: Installation result
+      description: List the halves installed, installer used, final result, and relevant redacted log.
+    validations:
+      required: true
+  - type: textarea
+    id: features
+    attributes:
+      label: Feature observations
+      description: Replace each "Not tested" only for an action you performed. Include failures as well as successes.
+      value: |
+        Left and right keys: Not tested
+        Modifiers and simultaneous keys: Not tested
+        VIA over USB: Not tested
+        VIA storage after normal restart: Not tested
+        Bluetooth slot 1: Not tested
+        Bluetooth slot 2: Not tested
+        Bluetooth slot 3: Not tested
+        Bluetooth reconnect and pairing: Not tested
+        RGB effects and brightness on both halves: Not tested
+        Idle and wake behavior: Not tested
+        Battery estimate: Not tested
+        Stock recovery after an existing failure: Not tested
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional observations
+      description: State test duration, cable setup, and remaining problems. Do not upload vendor firmware or full memory dumps.
