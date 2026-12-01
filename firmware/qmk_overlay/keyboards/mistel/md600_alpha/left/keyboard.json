@@ -1,0 +1,9 @@
+{
+  "keyboard_name": "MD600 Alpha RGB left experimental",
+  "usb": {
+    "pid": "0xA600"
+  },
+  "eeprom": {
+    "driver": "custom"
+  }
+}
