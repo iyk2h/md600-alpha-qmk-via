@@ -9,6 +9,11 @@ Installer/package versions and firmware versions are listed separately.
 - Make menu `8` wait for the application, compare the USB serial, and show the device that appears.
 - Keep the immediate stop for a short write on all other commands, including the version probe before the erase.
 - Add eight regression tests for these paths.
+- Add the official left stock V1.02.04 as a menu `6` choice. The default left image stays V1.02.06.
+- Download the 2023-09 Archisite ZIP for V1.02.04 with the same HTTPS client and pinned size and SHA-256 checks as the default ZIP.
+- Add `prepare_stock.py --left-v1.02.04` and `alpha_installer.py install --stock-version V1.02.04` for the CLI.
+- Record a detailed hardware follow-up. On one keyboard, DIP 1 (Mac layout) did not swap the left Windows and Alt keys on left V1.02.06. The swap worked again after a write of the original V1.02.04.
+- Add four regression tests for the version choice and the second archive.
 
 ## 0.2.1 · 2026-12-01
 

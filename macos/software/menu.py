@@ -34,14 +34,31 @@ def install_qmk():
     return client.main(["install","--side",side,"--firmware",str(image),"--sha256",digest,"--recovery-dir",str(recovery),"--reboot"])
 
 
+def left_stock_prompt():
+    print("왼쪽 순정 버전을 고르세요. 원래 버전을 모르면 기본값 1을 고르세요.")
+    print("1  V1.02.06 (2024-02 공식 배포, 기본)")
+    print("2  V1.02.04 (2023-09 공식 배포)")
+    print("한 실기기에서 V1.02.06은 DIP 1(Mac 배열)의 왼쪽 Win·Alt 교환을 하지 않았고, V1.02.04는 했습니다.")
+    value = input("> ").strip()
+    if value not in ("1","2"):
+        raise client.InstallerError("1 또는 2를 입력하세요.")
+    return None if value == "1" else "V1.02.04"
+
+
 def restore_stock():
     side = side_prompt()
+    stock_version = left_stock_prompt() if side == "left" else None
     directory, manifest = prepare_stock.prepare()
     item = manifest["images"][side]
+    if stock_version:
+        directory, item = prepare_stock.prepare_left_v10204(directory)
     print("공식 순정 버전으로 복구합니다: "+item["version"])
     if side == "left":
         print("왼쪽 순정 펌웨어는 QMK/VIA 저장 영역도 덮어씁니다. 기존 VIA 설정은 초기화됩니다.")
-    return client.main(["install","--side",side,"--firmware",str(directory/item["image"]),"--sha256",item["image_sha256"],"--purpose","restore","--recovery-dir",str(directory),"--reboot"])
+    command = ["install","--side",side,"--firmware",str(directory/item["image"]),"--sha256",item["image_sha256"],"--purpose","restore","--recovery-dir",str(directory),"--reboot"]
+    if stock_version:
+        command += ["--stock-version", stock_version]
+    return client.main(command)
 
 
 def main():

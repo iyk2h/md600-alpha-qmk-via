@@ -37,6 +37,14 @@ STOCK_RECOVERY = {
     "left": ("stock-left-V1.02.06.bin", "8bd1b6693ac239c824c81d1be314bbf94c954ed71cba6800a5066f0091521213", "b41a20d29143db6ea0c14aca2843d8257e83aaed343688efcf0d0bb5ed732927"),
     "right": ("stock-right-V1.02.00.bin", "949fb3f3a9d17555eb7ea22c81dbc438b196df77b6753dd090a15209d10e3717", "89f81803c2d951e8455aa9380f0e0322fc876e27081d4569cf811d80206eb2e8"),
 }
+# Other official stock releases that a user can select for restoration.
+# Each entry: image file, image SHA-256, version-page SHA-256, version-page file.
+STOCK_ALTERNATIVES = {
+    "left": {
+        "V1.02.04": ("stock-left-V1.02.04.bin", "618ec2af08596d7b69e17521dd09eda9a84319def0d2e2675222aa9ea0f0cbd8",
+                     "4f083f0815e11252c35783814a57cab33ddb8e1bf067eee67cedb3a4aa7bf7db", "stock-left-V1.02.04-version-page.bin"),
+    },
+}
 XOR_KEY = struct.pack("<13I", 0xe7c29474, 0x79084b10, 0x53d54b0d,
     0xfc1e8f32, 0x48e81a9b, 0x773c808e, 0xb7483552, 0xd9cb8c76,
     0x2a8c8bc6, 0x0967ada8, 0xd4520f5c, 0xd0c3279d, 0xeac091c5)
@@ -394,12 +402,21 @@ def data_directory():
     return Path.home()/"Library/Application Support/MD600 Alpha"
 
 
-def require_stock_recovery(directory, side):
+def stock_recovery_entry(side, stock_version=None):
+    if stock_version is None:
+        return (*STOCK_RECOVERY[side], f"stock-{side}-version-page.bin")
+    try:
+        return STOCK_ALTERNATIVES[side][stock_version]
+    except KeyError as exc:
+        raise InstallerError(f"No verified {stock_version} stock image exists for the {side} half.") from exc
+
+
+def require_stock_recovery(directory, side, stock_version=None):
     directory = Path(directory or data_directory()/"stock-recovery")
-    name, image_digest, version_digest = STOCK_RECOVERY[side]
+    name, image_digest, version_digest, version_name = stock_recovery_entry(side, stock_version)
     try:
         image = (directory/name).read_bytes()
-        version = (directory/f"stock-{side}-version-page.bin").read_bytes()
+        version = (directory/version_name).read_bytes()
     except OSError as exc:
         raise InstallerError("Prepare the official recovery files first: run prepare_stock.py or choose menu item 3.") from exc
     if sha256(image) != image_digest or sha256(version) != version_digest:
@@ -509,8 +526,11 @@ def enter_iap(info):
 def install(args):
     image = args.firmware.read_bytes()
     details = validate_image(image, args.side, args.sha256, args.purpose)
-    official_version = require_stock_recovery(args.recovery_dir, args.side)
-    if args.purpose == "restore" and details["sha256"] != STOCK_RECOVERY[args.side][1]:
+    if args.stock_version and args.purpose != "restore":
+        raise InstallerError("--stock-version applies only to stock restoration.")
+    stock_version = args.stock_version if args.purpose == "restore" else None
+    official_version = require_stock_recovery(args.recovery_dir, args.side, stock_version)
+    if args.purpose == "restore" and details["sha256"] != stock_recovery_entry(args.side, stock_version)[1]:
         raise InstallerError("Stock restoration accepts only the verified official Alpha application.")
     info = select_device(args.side)
     if args.backup:
@@ -659,6 +679,7 @@ def main(argv=None):
     p.add_argument("--purpose", choices=("qmk", "restore"), default="qmk")
     p.add_argument("--backup", type=Path, help="Existing completed backup, required if version metadata is already erased")
     p.add_argument("--recovery-dir", type=Path, help="Directory prepared by prepare_stock.py")
+    p.add_argument("--stock-version", help="Restore another verified stock release, for example V1.02.04 on the left half")
     p.add_argument("--version-page", type=Path, help="Validated matching vendor template for stock restoration")
     p.add_argument("--confirm", help="Exact printed INSTALL SIDE hash-prefix phrase; otherwise asks interactively")
     p.add_argument("--reboot", action="store_true", help="Request app boot only after verified installation")

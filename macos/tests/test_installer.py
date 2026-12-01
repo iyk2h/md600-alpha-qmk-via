@@ -1,5 +1,6 @@
 """Deterministic transport tests. Never open a physical USB device."""
 import importlib.util
+import io
 import json
 from pathlib import Path
 import struct
@@ -337,6 +338,38 @@ class InstallerTests(unittest.TestCase):
 
     def test_changed_archive_rejected_without_extracting(self):
         with self.assertRaises(client.InstallerError): prepare_stock.extract(b"not the official archive")
+
+    def test_stock_version_selects_its_own_files_and_hashes(self):
+        image, version = make_image(), make_version()
+        entry = ("alt.bin", client.sha256(image), client.sha256(version), "alt-version.bin")
+        with tempfile.TemporaryDirectory() as temp, \
+             patch.dict(client.STOCK_ALTERNATIVES, {"left": {"V1.02.04": entry}}):
+            root = Path(temp)
+            (root/"alt.bin").write_bytes(image)
+            (root/"alt-version.bin").write_bytes(version)
+            self.assertEqual(client.require_stock_recovery(root, "left", "V1.02.04"), version)
+            (root/"alt-version.bin").write_bytes(version[:-1] + b"x")
+            with self.assertRaisesRegex(client.InstallerError, "SHA-256"):
+                client.require_stock_recovery(root, "left", "V1.02.04")
+        with self.assertRaisesRegex(client.InstallerError, "No verified V1.02.04"):
+            client.stock_recovery_entry("right", "V1.02.04")
+        self.assertEqual(client.stock_recovery_entry("left")[3], "stock-left-version-page.bin")
+        self.assertEqual(client.STOCK_ALTERNATIVES["left"]["V1.02.04"][1], prepare_stock.LEFT_V10204["image_sha256"])
+
+    def test_restore_rejects_an_image_of_another_stock_version(self):
+        image, version = make_image(), make_version()
+        with tempfile.TemporaryDirectory() as temp, \
+             patch.object(client,"require_stock_recovery",return_value=version), \
+             patch.object(client,"select_device",side_effect=AssertionError("USB must not open")):
+            firmware = Path(temp)/"image.bin"
+            firmware.write_bytes(image)
+            base = ["install","--side","left","--firmware",str(firmware),"--purpose","restore"]
+            self.assertEqual(client.main(base + ["--stock-version","V1.02.04"]), 1)
+            self.assertEqual(client.main(base), 1)
+            qmk = ["install","--side","left","--firmware",str(firmware),"--stock-version","V1.02.04"]
+            with patch("sys.stderr", new_callable=io.StringIO) as error:
+                self.assertEqual(client.main(qmk), 1)
+            self.assertIn("only to stock restoration", error.getvalue())
 
     def test_non_mac_physical_access_refused(self):
         with patch.object(client.sys,"platform","linux"):
